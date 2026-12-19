@@ -1,0 +1,1719 @@
+
+  <!-- ==================== PERSISTENT TOP NAVIGATION SHELL ==================== -->
+  <header id="global-top-nav" class="global-top-nav hidden">
+    <div class="global-top-left">
+      <button id="btn-brand-home" class="brand-lockup brand-btn" type="button" title="Go to PLAY">
+        <svg width="34" height="34" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <polygon points="12,3 28,3 37,12 37,28 28,37 12,37 3,28 3,12" fill="#0D0918" stroke="#A855F7" stroke-width="2" stroke-linejoin="round" />
+          <path d="M26 10.5 A11.2 11.2 0 0 1 29.5 14 M29.5 26 A11.2 11.2 0 0 1 26 29.5 M14 29.5 A11.2 11.2 0 0 1 10.5 26 M10.5 14 A11.2 11.2 0 0 1 14 10.5" stroke="#C4B5FD" stroke-width="1.6" stroke-linecap="round" />
+          <line x1="20" y1="6" x2="20" y2="12.5" stroke="#F5FAFF" stroke-width="2" stroke-linecap="round" />
+          <line x1="20" y1="27.5" x2="20" y2="34" stroke="#F5FAFF" stroke-width="2" stroke-linecap="round" />
+          <line x1="6" y1="20" x2="12.5" y2="20" stroke="#F5FAFF" stroke-width="2" stroke-linecap="round" />
+          <line x1="27.5" y1="20" x2="34" y2="20" stroke="#F5FAFF" stroke-width="2" stroke-linecap="round" />
+          <polygon points="20,16.4 23.6,20 20,23.6 16.4,20" fill="#D946EF" />
+        </svg>
+        <div class="brand-wordmark">
+          <div class="brand-title brand-title-sm">AIM<span>RITUALS</span></div>
+          <div class="brand-sub">by <span id="main-creator-name">aaluMotaBhaalu</span></div>
+        </div>
+      </button>
+
+      <nav id="global-nav-tabs" class="global-nav-tabs" aria-label="Main Sections">
+        <button id="gnav-main" class="global-nav-tab is-active" data-nav="main_menu" type="button">PLAY</button>
+        <button id="gnav-train" class="global-nav-tab" data-nav="training_setup" type="button">TRAINING</button>
+        <button id="gnav-loadout" class="global-nav-tab" data-nav="profiles" type="button">LOADOUT</button>
+        <button id="gnav-history" class="global-nav-tab" data-nav="history" type="button">PROGRESS</button>
+        <button id="gnav-settings" class="global-nav-tab" data-nav="settings" type="button">SETTINGS</button>
+      </nav>
+    </div>
+
+    <div class="global-top-right">
+      <button id="btn-top-return-pause" class="btn-primary btn-top-pause hidden" type="button">&#9664; BACK TO PAUSE</button>
+      <button id="btn-active-pill" class="profile-pill" type="button" title="Open Loadout Sensitivity">
+        <span class="pill-dot"></span>
+        <span id="pill-name" style="font-weight:700;">Valorant Default</span>
+        <span class="pill-sep">|</span>
+        <span id="pill-sens" class="mono pill-muted">Sens 0.350</span>
+        <span class="pill-caret">&#9662;</span>
+      </button>
+      <button id="nav-quit" class="btn-destructive btn-top-quit" type="button" title="Exit AimRituals">
+        QUIT
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN MENU (CLASSIC HOME SCREEN) ==================== -->
+  <section id="screen-main" class="screen-main hidden">
+    <div class="arena-backdrop" aria-hidden="true">
+      <svg viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#D946EF" stop-opacity="0.52" />
+            <stop offset="45%" stop-color="#A855F7" stop-opacity="0.18" />
+            <stop offset="100%" stop-color="#0B0812" stop-opacity="0" />
+          </radialGradient>
+          <radialGradient id="orbSphere" cx="35%" cy="30%" r="70%">
+            <stop offset="0%" stop-color="#F5D0FE" />
+            <stop offset="35%" stop-color="#D946EF" />
+            <stop offset="85%" stop-color="#6D28D9" />
+            <stop offset="100%" stop-color="#3B0764" />
+          </radialGradient>
+          <linearGradient id="floorFade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0B0812" />
+            <stop offset="100%" stop-color="#13101D" />
+          </linearGradient>
+          <linearGradient id="pillarLight" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#A855F7" stop-opacity="0" />
+            <stop offset="50%" stop-color="#A855F7" stop-opacity="0.65" />
+            <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.1" />
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="1280" height="475" fill="#0B0812" />
+        <polygon points="540,90 1280,20 1280,475 540,475" fill="#100C1A" />
+        <rect x="760" y="135" width="440" height="340" fill="#13101D" stroke="#302442" stroke-opacity="0.45" stroke-width="1" />
+        <rect x="640" y="70" width="68" height="405" fill="#0E0A17" />
+        <rect x="860" y="210" width="240" height="265" fill="#120E1D" stroke="#302442" stroke-opacity="0.5" stroke-width="1" />
+        <rect x="716" y="185" width="3" height="230" fill="url(#pillarLight)" />
+        <rect x="1208" y="150" width="3.5" height="285" fill="url(#pillarLight)" />
+        <rect x="880" y="162" width="200" height="2.5" fill="#A855F7" fill-opacity="0.5" />
+        <!-- Concentric Tactical Ritual Calibration Rings on Back Wall -->
+        <g stroke="#A855F7" stroke-opacity="0.24" fill="none">
+          <circle cx="980" cy="340" r="108" stroke-width="1.5" stroke-dasharray="38 18" />
+          <circle cx="980" cy="340" r="76" stroke-width="1.2" stroke="#C4B5FD" stroke-opacity="0.22" stroke-dasharray="22 14" />
+          <line x1="980" y1="210" x2="980" y2="255" stroke-width="1.5" />
+          <line x1="980" y1="425" x2="980" y2="465" stroke-width="1.5" />
+          <line x1="850" y1="340" x2="895" y2="340" stroke-width="1.5" />
+          <line x1="1065" y1="340" x2="1110" y2="340" stroke-width="1.5" />
+        </g>
+        <polygon points="0,475 1280,475 1280,720 0,720" fill="url(#floorFade)" />
+        <g stroke="#302442" stroke-opacity="0.35" stroke-width="1">
+          <line x1="980" y1="475" x2="260" y2="720" />
+          <line x1="980" y1="475" x2="560" y2="720" />
+          <line x1="980" y1="475" x2="840" y2="720" />
+          <line x1="980" y1="475" x2="1120" y2="720" />
+          <line x1="980" y1="475" x2="1280" y2="620" />
+          <line x1="0" y1="530" x2="1280" y2="530" />
+          <line x1="0" y1="600" x2="1280" y2="600" />
+          <line x1="0" y1="680" x2="1280" y2="680" />
+        </g>
+        <ellipse cx="980" cy="498" rx="95" ry="18" fill="#D946EF" fill-opacity="0.14" />
+        <circle cx="980" cy="368" r="145" fill="url(#orbGlow)" />
+        <circle cx="980" cy="368" r="24" fill="url(#orbSphere)" />
+      </svg>
+    </div>
+    <div class="arena-scrim" aria-hidden="true"></div>
+
+    <header class="top-bar">
+      <div class="brand-lockup">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <polygon points="12,3 28,3 37,12 37,28 28,37 12,37 3,28 3,12" fill="#0D0918" stroke="#A855F7" stroke-width="2" stroke-linejoin="round" />
+          <path d="M26 10.5 A11.2 11.2 0 0 1 29.5 14 M29.5 26 A11.2 11.2 0 0 1 26 29.5 M14 29.5 A11.2 11.2 0 0 1 10.5 26 M10.5 14 A11.2 11.2 0 0 1 14 10.5" stroke="#C4B5FD" stroke-width="1.6" stroke-linecap="round" />
+          <line x1="20" y1="6" x2="20" y2="12.5" stroke="#F5FAFF" stroke-width="2" stroke-linecap="round" />
+          <line x1="20" y1="27.5" x2="20" y2="34" stroke="#F5FAFF" stroke-width="2" stroke-linecap="round" />
+          <line x1="6" y1="20" x2="12.5" y2="20" stroke="#F5FAFF" stroke-width="2" stroke-linecap="round" />
+          <line x1="27.5" y1="20" x2="34" y2="20" stroke="#F5FAFF" stroke-width="2" stroke-linecap="round" />
+          <polygon points="20,16.4 23.6,20 20,23.6 16.4,20" fill="#D946EF" />
+        </svg>
+        <div class="brand-wordmark">
+          <div class="brand-title">AIM<span>RITUALS</span></div>
+          <div class="brand-sub">by <span id="home-creator-name">aaluMotaBhaalu</span></div>
+        </div>
+      </div>
+
+      <button id="home-btn-active-pill" class="profile-pill" type="button" title="Open Loadout &amp; Sensitivity">
+        <span class="pill-dot"></span>
+        <span id="home-pill-name" style="font-weight:700;">Valorant Default</span>
+        <span class="pill-sep">|</span>
+        <span id="home-pill-sens" class="mono pill-muted">Sens 0.350</span>
+        <span class="pill-caret">&#9662;</span>
+      </button>
+    </header>
+
+    <main class="menu-stage">
+      <nav class="nav-rail" aria-label="Main Navigation">
+        <button id="nav-quick-start" class="nav-btn is-active" type="button">
+          <span class="nav-btn-left">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <polygon points="6,4 20,12 6,20" />
+            </svg>
+            <span>QUICK START</span>
+          </span>
+          <span style="color:var(--lavender);">&#8250;</span>
+        </button>
+
+        <button id="nav-train" class="nav-btn" type="button">
+          <span class="nav-btn-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="3" />
+              <line x1="12" y1="2" x2="12" y2="6" />
+              <line x1="12" y1="18" x2="12" y2="22" />
+            </svg>
+            <span>TRAINING</span>
+          </span>
+          <span style="color:var(--secondary);">&#8250;</span>
+        </button>
+
+        <button id="nav-profiles" class="nav-btn" type="button">
+          <span class="nav-btn-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <circle cx="9" cy="6" r="2" fill="currentColor" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <circle cx="15" cy="12" r="2" fill="currentColor" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+              <circle cx="10" cy="18" r="2" fill="currentColor" />
+            </svg>
+            <span>LOADOUT &amp; SENS</span>
+          </span>
+          <span style="color:var(--secondary);">&#8250;</span>
+        </button>
+
+        <button id="nav-history" class="nav-btn" type="button">
+          <span class="nav-btn-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="3,17 9,11 13,15 21,7" />
+              <polyline points="16,7 21,7 21,12" />
+            </svg>
+            <span>PROGRESS</span>
+          </span>
+          <span style="color:var(--secondary);">&#8250;</span>
+        </button>
+
+        <button id="nav-settings" class="nav-btn" type="button">
+          <span class="nav-btn-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+            </svg>
+            <span>SETTINGS</span>
+          </span>
+          <span style="color:var(--secondary);">&#8250;</span>
+        </button>
+
+        <button id="home-nav-quit" class="nav-btn is-quit" type="button">
+          <span class="nav-btn-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+              <polyline points="16,17 21,12 16,7" />
+              <line x1="21" y1="12" x2="9" y2="12" />
+            </svg>
+            <span>QUIT</span>
+          </span>
+        </button>
+      </nav>
+
+      <section class="hero-card" aria-label="Quick Start">
+        <div class="hero-eyebrow-row">
+          <div class="hero-eyebrow">// DAILY RITUAL LAUNCH</div>
+          <div class="ready-badge"><span></span>OFFLINE &bull; RAW INPUT</div>
+        </div>
+        <h1 class="hero-heading">LOCK IN YOUR<br /><em>AIM RITUALS</em></h1>
+        <p class="hero-desc">
+          Raw unaccelerated mouse input, accurate game sensitivity matching, and smooth distraction-free training.
+        </p>
+
+        <div id="main-crash-banner" class="hidden" style="margin:10px 0 6px;padding:10px 12px;border-radius:6px;background:rgba(239,68,68,0.12);border:1px solid rgba(248,113,113,0.55);display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:#FCA5A5;">
+          <span id="main-crash-text" style="flex:1;line-height:1.35;"></span>
+          <div style="display:flex;gap:6px;flex-shrink:0;">
+            <button id="btn-main-crash-logs" class="btn-secondary" type="button" style="height:28px;padding:0 10px;font-size:10.5px;">OPEN LOGS</button>
+            <button id="btn-main-crash-dismiss" class="btn-secondary" type="button" style="height:28px;padding:0 10px;font-size:10.5px;">DISMISS</button>
+          </div>
+        </div>
+
+        <div class="hero-mode-box">
+          <div class="hero-mode-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="3" />
+              <line x1="12" y1="2" x2="12" y2="6" />
+              <line x1="12" y1="18" x2="12" y2="22" />
+            </svg>
+          </div>
+          <div style="flex:1;min-width:0;">
+            <div class="hero-mode-label">Active Training Drill</div>
+            <div id="hero-mode-value" class="hero-mode-value">Static Clicking &bull; Medium</div>
+            <div id="hero-profile-meta" class="hero-mode-meta mono">
+              Valorant Default &bull; Sens 0.350
+            </div>
+          </div>
+        </div>
+
+        <div id="home-parity-row" class="home-parity-row hidden">
+          <button id="btn-main-parity-jump" class="home-parity-strip" type="button" title="Review Setup Notices">
+            <span class="home-parity-dot"></span>
+            <span id="main-parity-text" class="home-parity-text">Setup notice — click to fix</span>
+            <span class="home-parity-link">FIX &rarr;</span>
+          </button>
+          <button id="btn-main-parity-ignore" class="parity-ignore-icon" type="button" title="Ignore setup warning">&times;</button>
+        </div>
+
+        <div class="home-cta-stack">
+          <button id="btn-enter-arena" class="btn-primary btn-enter-arena" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <polygon points="5,3 20,12 5,21" />
+            </svg>
+            <span>ENTER 3D ARENA</span>
+          </button>
+          <button id="btn-main-quick-routine" class="btn-secondary home-routine-btn" type="button">
+            &#9654; RUN ACTIVE ROUTINE PLAYLIST
+          </button>
+        </div>
+      </section>
+    </main>
+  </section>
+
+  <!-- ==================== LOADOUT (SENSITIVITY / CROSSHAIR / ARENA / CONVERTER) ==================== -->
+  <section id="screen-profiles" class="screen-profiles hidden">
+    <header class="profiles-header">
+      <div class="profiles-header-left">
+        <button id="btn-profiles-back" class="btn-back submenu-back-btn" type="button">&#9664; BACK</button>
+        <div class="header-sep"></div>
+        <h1 class="header-title">LOADOUT</h1>
+      </div>
+
+      <nav class="setup-tabs" aria-label="Loadout Tabs">
+        <button id="tab-profiles-editor" class="setup-tab is-active" type="button">SENSITIVITY</button>
+        <button id="tab-loadout-crosshair" class="setup-tab" type="button">CROSSHAIR</button>
+        <button id="tab-loadout-arena" class="setup-tab" type="button">ARENA &amp; SKY</button>
+        <button id="tab-profiles-converter" class="setup-tab" type="button">SENSI CONVERTER</button>
+      </nav>
+    </header>
+
+    <div id="loadout-profiles-workspace" class="profiles-workspace">
+      <!-- Left Sidebar (30%): Saved Profiles -->
+      <aside id="loadout-profiles-sidebar" class="panel-card">
+        <div class="panel-head">
+          <span class="panel-kicker">SAVED PROFILES</span>
+          <span id="profiles-count" class="panel-count mono">0</span>
+        </div>
+
+        <div id="profile-list" class="profile-list" role="listbox" aria-label="Saved Profiles"></div>
+
+        <div class="sidebar-actions">
+          <button id="btn-profile-new" class="btn-secondary" type="button">+ NEW</button>
+          <button id="btn-profile-copy" class="btn-secondary" type="button">DUPLICATE</button>
+          <button id="btn-profile-delete" class="btn-destructive" type="button">DELETE</button>
+        </div>
+
+        <div class="sidebar-actions-io">
+          <button id="btn-profile-import" class="btn-secondary" type="button">IMPORT</button>
+          <button id="btn-profile-export" class="btn-secondary" type="button">EXPORT</button>
+          <input id="input-profile-file" type="file" accept=".json,application/json" class="hidden" />
+        </div>
+      </aside>
+
+      <!-- Right Panel (70%): Sensitivity Configuration & Native Converter -->
+      <section class="panel-card">
+        <div id="profiles-editor-view" style="flex:1;min-height:0;display:flex;flex-direction:column;">
+          <div class="config-title-row">
+            <div>
+              <h2 class="config-title">SENSITIVITY CONFIGURATION</h2>
+              <p class="config-subtitle">Select a game preset and dial in your exact in-game sensitivity.</p>
+            </div>
+          </div>
+
+          <div class="config-body">
+            <div class="form-row-2col">
+              <div class="field-group">
+                <label class="field-label" for="input-profile-name">PROFILE NAME</label>
+                <input id="input-profile-name" type="text" autocomplete="off" spellcheck="false" maxlength="48" />
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="select-game-preset">GAME PRESET</label>
+                <select id="select-game-preset"></select>
+              </div>
+            </div>
+
+            <div id="valo-import-bar" class="valo-import-bar hidden">
+              <div class="valo-import-copy">
+                <div class="valo-import-title">VALORANT SENSITIVITY SOURCE</div>
+                <div class="valo-import-desc">Enter your sensitivity manually below, or import it directly from local VALORANT config.</div>
+              </div>
+              <button id="btn-import-valorant-cfg" class="btn-secondary" type="button" style="height:34px;padding:0 12px;font-size:11px;white-space:nowrap;">
+                IMPORT LOCAL VALORANT CONFIG
+              </button>
+            </div>
+
+            <div class="sens-card">
+              <div class="sens-card-top">
+                <div>
+                  <div id="sens-title" class="field-label">IN-GAME SENSITIVITY</div>
+                  <div id="sens-subtitle" class="sens-sub">Fine-tune using the slider or direct numeric entry.</div>
+                </div>
+                <input id="input-sens-num" type="number" step="any" min="0.0001" max="200" />
+              </div>
+
+              <div class="slider-wrap">
+                <input id="input-sens-slider" class="violet-slider" type="range" min="0.01" max="5" step="0.005" />
+                <div class="slider-scale mono">
+                  <span id="slider-min-label">0.01</span>
+                  <span id="slider-mid-label">2.50</span>
+                  <span id="slider-max-label">5.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="input-profile-dpi">MOUSE DPI</label>
+              <input id="input-profile-dpi" type="number" step="50" min="100" max="25600" style="width:100%;text-align:left;" />
+            </div>
+
+            <div class="conv-kpi-grid" style="grid-template-columns:repeat(2,minmax(0,1fr));">
+              <div class="kpi-box"><div class="kpi-k">360&deg; DISTANCE</div><div id="prof-cm360" class="kpi-v mono">--</div></div>
+              <div class="kpi-box"><div class="kpi-k">EDPI</div><div id="prof-edpi" class="kpi-v mono">--</div></div>
+            </div>
+
+            <div id="telemetry-banner" class="validation-banner hidden"></div>
+
+            <div id="profiles-parity-box" class="parity-card">
+              <div class="parity-head">
+                <span class="field-label" style="margin:0;">SETUP CHECK</span>
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                  <button id="btn-profiles-parity-reset" class="btn-secondary parity-reset-btn hidden" type="button">RESTORE</button>
+                  <button id="btn-profiles-parity-ignoreall" class="btn-secondary parity-ignore-all hidden" type="button">IGNORE ALL</button>
+                  <button id="btn-profiles-parity-fixall" class="btn-secondary parity-fix-all hidden" type="button">FIX ALL</button>
+                  <span id="profiles-parity-badge" class="parity-badge">CHECKING</span>
+                </div>
+              </div>
+              <div id="profiles-parity-list" class="parity-list"></div>
+            </div>
+          </div>
+
+          <div class="config-footer">
+            <div id="profiles-status" class="status-text"></div>
+            <div class="config-cta-group">
+              <button id="btn-profiles-arena-cta" class="btn-secondary btn-secondary-cta" type="button">
+                &#9654; ENTER ARENA
+              </button>
+              <button id="btn-apply-active" class="btn-primary btn-apply" type="button">
+                &#10003; APPLY &amp; SET ACTIVE
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="profiles-converter-view" class="conv-view hidden">
+          <div class="config-title-row">
+            <div>
+              <h2 class="config-title">SENSI CONVERTER</h2>
+              <p class="config-subtitle">Convert your exact mouse feel across supported games.</p>
+            </div>
+            <button id="btn-conv-swap" class="btn-secondary" type="button" style="height:32px;padding:0 12px;font-size:11px;">&#8644; SWAP GAMES</button>
+          </div>
+
+          <div class="conv-scroll">
+            <div class="conv-pairs-row">
+              <div class="segmented-group">
+                <button class="seg-btn conv-pair-btn" data-src="Valorant" data-dst="RobloxGeneric" type="button">Valorant &rarr; Roblox</button>
+                <button class="seg-btn conv-pair-btn" data-src="Valorant" data-dst="CounterStrike2" type="button">Valorant &rarr; CS2</button>
+                <button class="seg-btn conv-pair-btn" data-src="Valorant" data-dst="ApexLegends" type="button">Valorant &rarr; Apex</button>
+                <button class="seg-btn conv-pair-btn" data-src="CounterStrike2" data-dst="Valorant" type="button">CS2 &rarr; Valorant</button>
+                <button class="seg-btn conv-pair-btn" data-src="MinecraftJava" data-dst="Valorant" type="button">MC &rarr; Valorant</button>
+              </div>
+            </div>
+
+            <div class="form-row-2col">
+              <div class="field-group">
+                <label class="field-label" for="conv-src-game">FROM GAME</label>
+                <select id="conv-src-game"></select>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="conv-dst-game">CONVERT TO</label>
+                <select id="conv-dst-game"></select>
+              </div>
+            </div>
+
+            <div class="settings-grid-2" style="grid-template-columns:1fr 1fr 1fr;">
+              <div class="field-group">
+                <label class="field-label" for="conv-src-sens">SOURCE SENSITIVITY</label>
+                <input id="conv-src-sens" type="number" step="any" min="0.0001" max="500" />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="conv-src-dpi">SOURCE DPI</label>
+                <input id="conv-src-dpi" type="number" step="50" min="100" max="25600" />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="conv-dst-dpi">TARGET DPI</label>
+                <input id="conv-dst-dpi" type="number" step="50" min="100" max="25600" />
+              </div>
+            </div>
+
+            <div class="conv-result-card">
+              <div class="conv-result-head">
+                <div>
+                  <div id="conv-dst-title" class="field-label">ROBLOX SENSITIVITY</div>
+                  <div id="conv-dst-sens" class="conv-result-num mono">0.0616</div>
+                </div>
+                <button id="btn-conv-copy" class="btn-secondary" type="button" style="height:34px;padding:0 14px;font-size:11.5px;">COPY SENS</button>
+              </div>
+
+              <div class="conv-kpi-grid" style="grid-template-columns:repeat(3,minmax(0,1fr));">
+                <div class="kpi-box"><div class="kpi-k">360&deg; DISTANCE</div><div id="conv-cm360" class="kpi-v mono">46.65 cm</div></div>
+                <div class="kpi-box"><div class="kpi-k">SOURCE EDPI</div><div id="conv-edpi" class="kpi-v mono">280</div></div>
+                <div class="kpi-box"><div class="kpi-k">FEEL PACE</div><div id="conv-pace" class="kpi-v" style="font-size:13px;">Tactical Precision</div></div>
+              </div>
+            </div>
+
+            <div id="conv-note" class="game-notes"></div>
+            <div id="conv-warn" class="validation-banner is-warning hidden"></div>
+
+            <div>
+              <div class="field-label" style="margin-bottom:6px;">ALL SUPPORTED GAMES (CLICK TO TARGET)</div>
+              <div id="conv-matrix-grid" class="conv-matrix-grid"></div>
+            </div>
+          </div>
+
+          <div class="config-footer">
+            <div id="conv-status" class="status-text"></div>
+            <div class="config-cta-group">
+              <button id="btn-conv-load-draft" class="btn-secondary btn-secondary-cta" type="button">
+                LOAD INTO DRAFT
+              </button>
+              <button id="btn-conv-create-profile" class="btn-primary btn-apply" type="button">
+                + CREATE &amp; ACTIVATE
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="loadout-crosshair-view" class="loadout-scroll-view hidden">
+      <div class="panel-card" style="padding:18px 20px;gap:14px;">
+        <div class="settings-section">
+          <div class="settings-section-title">CROSSHAIR PROFILES</div>
+
+          <div class="settings-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="select-xhair-profile">ACTIVE CROSSHAIR PROFILE</label>
+              <select id="select-xhair-profile"></select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="input-xhair-name">PROFILE NAME</label>
+              <div style="display:flex;gap:8px;">
+                <input id="input-xhair-name" type="text" maxlength="48" spellcheck="false" style="flex:1;" />
+                <button id="btn-xhair-rename" class="btn-secondary" type="button" style="height:36px;padding:0 14px;font-size:11.5px;">SAVE</button>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button id="btn-xhair-new" class="btn-secondary" type="button" style="height:32px;padding:0 12px;font-size:11px;">+ NEW</button>
+              <button id="btn-xhair-copy" class="btn-secondary" type="button" style="height:32px;padding:0 12px;font-size:11px;">DUPLICATE</button>
+              <button id="btn-xhair-delete" class="btn-destructive" type="button" style="height:32px;padding:0 12px;font-size:11px;">DELETE</button>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button id="btn-xhair-high-contrast" class="btn-secondary" type="button" style="height:32px;padding:0 12px;font-size:11px;border-color:rgba(255,255,255,0.45);color:#FFFFFF;">HIGH CONTRAST</button>
+              <button id="btn-xhair-import" class="btn-secondary" type="button" style="height:32px;padding:0 12px;font-size:11px;">IMPORT</button>
+              <button id="btn-xhair-export" class="btn-secondary" type="button" style="height:32px;padding:0 12px;font-size:11px;">EXPORT</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <div class="settings-section-title">PREVIEW &amp; CUSTOMIZER</div>
+          <div class="xhair-preview-stage">
+            <div class="xhair-preview-orb"></div>
+            <div id="xhair-preview-canvas" class="xhair-canvas"></div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-label">RETICLE PATTERN</div>
+            <div id="set-xhair-styles" class="segmented-group"></div>
+          </div>
+
+          <div class="settings-row">
+            <div class="settings-row-info">
+              <div class="settings-row-title">Color</div>
+            </div>
+            <div class="xhair-swatch-row">
+              <button class="swatch-btn" data-color="#F5FAFF" style="background:#F5FAFF;" type="button" title="Ice White"></button>
+              <button class="swatch-btn" data-color="#34D399" style="background:#34D399;" type="button" title="Mint Green"></button>
+              <button class="swatch-btn" data-color="#22D3EE" style="background:#22D3EE;" type="button" title="Cyan"></button>
+              <button class="swatch-btn" data-color="#D946EF" style="background:#D946EF;" type="button" title="Neon Magenta"></button>
+              <button class="swatch-btn" data-color="#FBBF24" style="background:#FBBF24;" type="button" title="Amber"></button>
+              <button class="swatch-btn" data-color="#F87171" style="background:#F87171;" type="button" title="Crimson"></button>
+              <input id="set-xhair-color" type="color" value="#F5FAFF" style="width:34px;height:26px;background:transparent;border:none;cursor:pointer;" />
+              <span id="val-xhair-hex" class="mono" style="font-size:12px;color:var(--lavender);">#F5FAFF</span>
+            </div>
+          </div>
+
+          <div class="settings-row">
+            <div class="settings-row-info">
+              <div class="settings-row-title">Center Dot</div>
+              <div class="settings-row-desc">Show a dot at the center of your reticle.</div>
+            </div>
+            <button id="sw-xhair-dot" class="toggle-switch" type="button" role="switch" aria-checked="true">
+              <span class="toggle-track"><span class="toggle-thumb"></span></span>
+              <span class="toggle-label">ON</span>
+            </button>
+          </div>
+
+          <div class="settings-row">
+            <div class="settings-row-info">
+              <div class="settings-row-title">Dark Outline</div>
+              <div class="settings-row-desc">Add a dark border around lines for orb contrast.</div>
+            </div>
+            <button id="sw-xhair-outline" class="toggle-switch" type="button" role="switch" aria-checked="true">
+              <span class="toggle-track"><span class="toggle-thumb"></span></span>
+              <span class="toggle-label">ON</span>
+            </button>
+          </div>
+
+          <div class="settings-grid-2">
+            <div class="field-group">
+              <label class="field-label" for="set-xhair-len">ARM LENGTH (PX)</label>
+              <div class="slider-inline">
+                <input id="set-xhair-len" class="violet-slider" type="range" min="2" max="28" step="1" />
+                <span id="val-xhair-len" class="slider-val-pill mono">6 px</span>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="set-xhair-thick">LINE THICKNESS (PX)</label>
+              <div class="slider-inline">
+                <input id="set-xhair-thick" class="violet-slider" type="range" min="1" max="8" step="1" />
+                <span id="val-xhair-thick" class="slider-val-pill mono">2 px</span>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="set-xhair-gap">CENTER GAP (PX)</label>
+              <div class="slider-inline">
+                <input id="set-xhair-gap" class="violet-slider" type="range" min="0" max="24" step="1" />
+                <span id="val-xhair-gap" class="slider-val-pill mono">4 px</span>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="set-xhair-dot-size">CENTER DOT SIZE (PX)</label>
+              <div class="slider-inline">
+                <input id="set-xhair-dot-size" class="violet-slider" type="range" min="1" max="10" step="1" />
+                <span id="val-xhair-dot-size" class="slider-val-pill mono">3 px</span>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="set-xhair-out-thick">OUTLINE THICKNESS (PX)</label>
+              <div class="slider-inline">
+                <input id="set-xhair-out-thick" class="violet-slider" type="range" min="1" max="3" step="1" />
+                <span id="val-xhair-out-thick" class="slider-val-pill mono">1 px</span>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="set-xhair-opacity">OPACITY</label>
+              <div class="slider-inline">
+                <input id="set-xhair-opacity" class="violet-slider" type="range" min="10" max="100" step="5" />
+                <span id="val-xhair-opacity" class="slider-val-pill mono">95%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="loadout-arena-view" class="loadout-scroll-view hidden">
+      <div class="panel-card" style="padding:18px 20px;gap:16px;">
+        <div class="settings-section">
+          <div class="settings-section-title">ARENA &amp; SKY PREVIEW</div>
+          <div class="arena-preview-stage">
+            <canvas id="arena-preview-canvas" class="arena-preview-canvas" width="720" height="196"></canvas>
+            <div class="arena-preview-overlay">
+              <span id="arena-preview-meta" class="arena-preview-pill mono">Obsidian Grid &bull; Theme Sky</span>
+              <span id="arena-preview-target-pill" class="arena-preview-pill mono">Auto Targets</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <div class="settings-section-title">ARENA SURFACE, GEOMETRY &amp; SKY</div>
+
+          <div class="settings-row">
+            <div class="settings-row-info">
+              <div class="settings-row-title">Arena Color Theme</div>
+              <div class="settings-row-desc">Switch between dark and light room environments (Alt+1..4 during training).</div>
+            </div>
+            <select id="set-arena-theme" style="min-width:230px;max-width:300px;"></select>
+          </div>
+
+          <div class="settings-row">
+            <div class="settings-row-info">
+              <div class="settings-row-title">Surface Pattern</div>
+              <div class="settings-row-desc">Choose clean walls/floors, grid lines, checkerboard, or textured concrete (Alt+P).</div>
+            </div>
+            <select id="set-arena-pattern" style="min-width:230px;max-width:300px;"></select>
+          </div>
+
+          <div class="settings-row">
+            <div class="settings-row-info">
+              <div class="settings-row-title">Arena Enclosure</div>
+              <div class="settings-row-desc">Switch between an open floor range, open horizon, or enclosed room (Alt+V).</div>
+            </div>
+            <div class="segmented-group">
+              <button class="seg-btn arena-enc-btn" data-enc="open_curb" type="button">Open + Curb</button>
+              <button class="seg-btn arena-enc-btn" data-enc="open_void" type="button">Open Void</button>
+              <button class="seg-btn arena-enc-btn" data-enc="enclosed" type="button">Enclosed Room</button>
+            </div>
+          </div>
+
+          <div class="settings-row">
+            <div class="settings-row-info">
+              <div class="settings-row-title">Sky Preset</div>
+              <div class="settings-row-desc">Choose the sky look (opens the roof if in an enclosed room). Alt+K in arena.</div>
+            </div>
+            <select id="set-arena-sky" style="min-width:230px;max-width:300px;"></select>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <div class="settings-section-title">TARGET COLOR THEME</div>
+          <p class="settings-row-desc" style="margin-bottom:8px;">
+            Pick high-contrast target orb colors matched for dark or bright arena rooms.
+          </p>
+          <div id="arena-target-color-grid" class="target-theme-grid">
+            <button class="target-theme-btn is-active" data-target-color="auto" type="button">
+              <div class="target-theme-swatches">
+                <span class="swatch-pair"><i style="background:#D946EF;"></i><i style="background:#DC2626;"></i></span>
+                <span class="target-theme-tag">RECOMMENDED</span>
+              </div>
+              <div class="target-theme-name">Auto (Match Arena)</div>
+              <div class="target-theme-desc">Neon Violet on dark rooms; deep Crimson on bright light rooms.</div>
+            </button>
+
+            <button class="target-theme-btn" data-target-color="neon_violet" type="button">
+              <div class="target-theme-swatches">
+                <span class="swatch-pair"><i style="background:#D946EF;"></i><i style="background:#06B6D4;"></i></span>
+                <span class="target-theme-tag">DARK ARENA</span>
+              </div>
+              <div class="target-theme-name">Neon Violet &amp; Cyan</div>
+              <div class="target-theme-desc">Bright magenta and cyan orbs for dark Obsidian and Cyber Violet rooms.</div>
+            </button>
+
+            <button class="target-theme-btn" data-target-color="crimson_cobalt" type="button">
+              <div class="target-theme-swatches">
+                <span class="swatch-pair"><i style="background:#DC2626;"></i><i style="background:#1D4ED8;"></i></span>
+                <span class="target-theme-tag">LIGHT ARENA</span>
+              </div>
+              <div class="target-theme-name">Crimson &amp; Cobalt</div>
+              <div class="target-theme-desc">High-contrast red and deep blue spheres for bright Studio rooms.</div>
+            </button>
+
+            <button class="target-theme-btn" data-target-color="solar_amber" type="button">
+              <div class="target-theme-swatches">
+                <span class="swatch-pair"><i style="background:#F59E0B;"></i><i style="background:#10B981;"></i></span>
+                <span class="target-theme-tag">UNIVERSAL</span>
+              </div>
+              <div class="target-theme-name">Tactical Amber &amp; Emerald</div>
+              <div class="target-theme-desc">High-separation gold &amp; emerald orbs visible on every arena surface.</div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TRAINING SETUP ==================== -->
+  <section id="screen-training-setup" class="screen-setup hidden">
+    <header class="setup-header">
+      <div class="profiles-header-left">
+        <button id="btn-setup-back" class="btn-back submenu-back-btn" type="button">&#9664; BACK</button>
+        <div class="header-sep"></div>
+        <h1 class="header-title">TRAINING</h1>
+      </div>
+
+      <nav class="setup-tabs" aria-label="Training Type">
+        <button id="tab-setup-single" class="setup-tab is-active" type="button">SINGLE MODE</button>
+        <button id="tab-setup-routines" class="setup-tab" type="button">TRAINING ROUTINES</button>
+      </nav>
+    </header>
+
+    <div id="setup-single-view" class="setup-workspace">
+      <section id="modes-grid" class="modes-grid" aria-label="Training Modes"></section>
+
+      <aside class="setup-sidebar">
+        <div class="setup-side-scroll">
+          <div class="config-title-row" style="padding-bottom:8px;">
+            <div>
+              <div class="panel-kicker">CONFIGURATION</div>
+              <h2 id="setup-mode-title" class="config-title" style="margin-top:4px;">STATIC CLICKING</h2>
+            </div>
+          </div>
+
+          <div class="mode-guide-card">
+            <div class="mode-guide-head">
+              <span class="field-label" style="margin:0;">HOW IT WORKS</span>
+              <span id="setup-mode-category" class="mode-cat-tag">Clicking</span>
+            </div>
+            <p id="setup-mode-guide" class="mode-guide-text">
+              Stationary targets appear in front of you at once.
+            </p>
+          </div>
+
+          <div id="setup-mode-options" class="custom-box hidden">
+            <div id="opt-row-count" class="field-group hidden" style="gap:6px;">
+              <div class="sens-card-top">
+                <span id="opt-count-label" class="field-label" style="margin:0;">TARGETS ON SCREEN</span>
+                <span id="opt-count-val" class="mono" style="font-size:13px;font-weight:700;color:var(--lavender);">3</span>
+              </div>
+              <input id="opt-count-slider" class="violet-slider" type="range" min="1" max="10" step="1" value="3" />
+            </div>
+
+            <div id="opt-row-grid-size" class="field-group hidden" style="gap:6px;">
+              <span class="field-label" style="margin:0;">GRID LAYOUT</span>
+              <div class="seg-wrap seg-grid-3">
+                <button type="button" class="seg-btn grid-size-btn" data-grid="4">4 &times; 4</button>
+                <button type="button" class="seg-btn grid-size-btn" data-grid="5">5 &times; 5</button>
+                <button type="button" class="seg-btn grid-size-btn" data-grid="6">6 &times; 6</button>
+              </div>
+            </div>
+
+            <div id="opt-row-grid-box" class="field-group hidden" style="gap:6px;">
+              <div class="sens-card-top">
+                <span class="field-label" style="margin:0;">GRID BOX SIZE</span>
+                <span id="opt-box-val" class="mono" style="font-size:13px;font-weight:700;color:var(--lavender);">3.6 m</span>
+              </div>
+              <input id="opt-box-slider" class="violet-slider" type="range" min="0.8" max="7.5" step="0.1" value="3.6" />
+            </div>
+
+            <div id="opt-row-hp-trigger" class="field-group hidden" style="gap:6px;">
+              <span class="field-label" style="margin:0;">DAMAGE TRIGGER</span>
+              <div class="seg-wrap seg-grid-2">
+                <button type="button" class="seg-btn hp-trigger-btn" data-hold="false">Hover (Auto)</button>
+                <button type="button" class="seg-btn hp-trigger-btn" data-hold="true">Hold Click</button>
+              </div>
+            </div>
+
+            <div id="opt-row-hp-regen" class="settings-row hidden" style="min-height:30px;">
+              <span class="field-label" style="margin:0;">HP REGEN OFF-TARGET</span>
+              <button id="sw-hp-regen" class="toggle-switch" type="button" role="switch" aria-checked="false">
+                <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                <span class="toggle-label">OFF</span>
+              </button>
+            </div>
+
+            <div id="opt-row-pattern" class="custom-row hidden">
+              <label for="opt-pattern">Movement Pattern</label>
+              <select id="opt-pattern"></select>
+            </div>
+
+            <div id="opt-row-strafe-bob" class="field-group hidden" style="gap:6px;">
+              <span class="field-label" style="margin:0;">VERTICAL MOTION</span>
+              <div class="seg-wrap seg-grid-2">
+                <button type="button" class="seg-btn strafe-bob-btn" data-bob="0">Flat AD-AD</button>
+                <button type="button" class="seg-btn strafe-bob-btn" data-bob="0.55">Pasu Bob</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">DIFFICULTY</span>
+            <div class="seg-wrap seg-grid-4">
+              <button type="button" class="seg-btn diff-btn" data-diff="Easy">Easy</button>
+              <button type="button" class="seg-btn diff-btn is-active" data-diff="Medium">Medium</button>
+              <button type="button" class="seg-btn diff-btn" data-diff="Hard">Hard</button>
+              <button type="button" class="seg-btn diff-btn" data-diff="Custom">Custom</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">SESSION DURATION</span>
+            <div class="seg-grid-4">
+              <button type="button" class="dur-btn" data-dur="30">30s</button>
+              <button type="button" class="dur-btn is-active" data-dur="60">60s</button>
+              <button type="button" class="dur-btn" data-dur="90">90s</button>
+              <button type="button" class="dur-btn" data-dur="120">120s</button>
+            </div>
+          </div>
+
+          <div class="sens-card" style="padding:12px 14px; gap:8px;">
+            <div class="sens-card-top">
+              <span class="field-label">TARGET SIZE</span>
+              <span id="setup-size-val" class="mono" style="font-size:12.5px;font-weight:700;">1.00x</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="sens-sub" style="margin:0;font-size:11px;">Adjust size manually or match VALORANT Range head</span>
+              <button id="btn-setup-bot-head" class="seg-btn" type="button" style="flex:0 0 auto;height:28px;padding:0 10px;font-size:11px;" title="Matches the exact VALORANT Practice Range bot head size">
+                Bot Head Size
+              </button>
+            </div>
+            <input id="setup-size-slider" class="violet-slider" type="range" min="0.35" max="1.50" step="0.05" value="1.00" />
+            <div class="slider-scale mono">
+              <span>0.35x</span>
+              <span>1.00x</span>
+              <span>1.50x</span>
+            </div>
+          </div>
+
+          <div id="setup-custom-box" class="custom-box hidden">
+            <div class="adaptive-banner">
+              <span class="adaptive-badge">PACE-ADAPTIVE</span>
+              <span class="adaptive-desc">Adapts target speed, spread &amp; size live to your pace.</span>
+            </div>
+            <div id="custom-row-speed" class="custom-row hidden">
+              <label for="custom-speed">Target Speed (m/s)</label>
+              <input id="custom-speed" type="number" min="0.5" max="9.0" step="0.2" value="3.4" />
+            </div>
+            <div id="custom-row-angle" class="custom-row hidden">
+              <label for="custom-angle">Max Flick Angle (&deg;)</label>
+              <input id="custom-angle" type="number" min="5" max="50" step="2" value="30" />
+            </div>
+            <div id="custom-row-ttk" class="custom-row hidden">
+              <label for="custom-ttk">Target TTK (sec)</label>
+              <input id="custom-ttk" type="number" min="0.35" max="2.5" step="0.05" value="0.90" />
+            </div>
+            <div id="custom-row-lifetime" class="custom-row hidden">
+              <label for="custom-lifetime">Target Lifetime (sec)</label>
+              <input id="custom-lifetime" type="number" min="0.40" max="2.20" step="0.05" value="0.90" />
+            </div>
+          </div>
+
+          <div class="custom-box" style="gap:8px;">
+            <span class="field-label" style="margin:0;">SESSION TIMING</span>
+            <div class="settings-row" style="min-height:30px;">
+              <div class="settings-row-info">
+                <div class="settings-row-title" style="font-size:12px;">LMB Ready Gate &amp; 3-2-1</div>
+                <div class="settings-row-desc" style="font-size:11px;">Wait for click before starting session.</div>
+              </div>
+              <button id="sw-gate-lmb" class="toggle-switch" type="button" role="switch" aria-checked="true">
+                <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                <span class="toggle-label">ON</span>
+              </button>
+            </div>
+            <div class="settings-row" style="min-height:30px;">
+              <div class="settings-row-info">
+                <div class="settings-row-title" style="font-size:12px;">Countdown on Pause Resume</div>
+                <div class="settings-row-desc" style="font-size:11px;">Count 3-2-1 when resuming a run.</div>
+              </div>
+              <button id="sw-resume-countdown" class="toggle-switch" type="button" role="switch" aria-checked="false">
+                <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                <span class="toggle-label">OFF</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="profile-summary-strip">
+            <span class="field-label" style="margin:0;">PROFILE</span>
+            <span id="setup-profile-summary" class="mono" style="color:var(--on-surface);font-weight:600;">Valorant Default &bull; Sens 0.350</span>
+          </div>
+        </div>
+
+        <button id="btn-setup-start" class="btn-primary btn-start-session" type="button">
+          &#9654; START SESSION
+        </button>
+      </aside>
+    </div>
+
+    <div id="setup-routines-view" class="routines-workspace hidden">
+      <aside class="panel-card">
+        <div class="panel-head">
+          <span class="panel-kicker">SAVED ROUTINES</span>
+          <span id="routines-count" class="panel-count mono">0</span>
+        </div>
+
+        <div id="routine-list" class="profile-list" role="listbox" aria-label="Saved Routines"></div>
+
+        <div class="sidebar-actions">
+          <button id="btn-routine-new" class="btn-secondary" type="button">+ NEW</button>
+          <button id="btn-routine-copy" class="btn-secondary" type="button">DUPLICATE</button>
+          <button id="btn-routine-delete" class="btn-destructive" type="button">DELETE</button>
+        </div>
+
+        <div class="sidebar-actions-io">
+          <button id="btn-routine-import" class="btn-secondary" type="button">IMPORT</button>
+          <button id="btn-routine-export" class="btn-secondary" type="button">EXPORT</button>
+        </div>
+      </aside>
+
+      <section class="panel-card" style="gap:10px;">
+        <div class="config-title-row" style="padding-bottom:10px;">
+          <div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <h2 class="config-title">ROUTINE BUILDER</h2>
+              <span id="routine-dirty-pill" class="routine-dirty-pill hidden">UNSAVED EDITS</span>
+            </div>
+            <p class="config-subtitle">Customize each stage&rsquo;s mode, difficulty, duration, and target size.</p>
+          </div>
+          <span id="routine-total-dur" class="mode-cat-tag mono">0s &bull; 0 STAGES</span>
+        </div>
+
+        <div class="form-row-2col" style="flex-shrink:0;">
+          <div class="field-group">
+            <label class="field-label" for="input-routine-name">ROUTINE NAME</label>
+            <input id="input-routine-name" type="text" autocomplete="off" spellcheck="false" maxlength="48" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="input-routine-desc">NOTES / FOCUS</label>
+            <input id="input-routine-desc" type="text" autocomplete="off" spellcheck="false" maxlength="180" />
+          </div>
+        </div>
+
+        <div class="routine-toolbar">
+          <span class="field-label" style="margin:0;">PLAYLIST STAGES (UP TO 20)</span>
+          <button id="btn-routine-add-step" class="btn-secondary" type="button" style="height:30px;padding:0 12px;font-size:11px;">+ ADD STAGE</button>
+        </div>
+
+        <div id="routine-steps-list" class="routine-steps-list"></div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:10px;border-top:1px solid var(--outline);flex-shrink:0;">
+          <div id="routine-status" class="status-text" style="flex:1;margin:0;"></div>
+          <button id="btn-routine-save" class="btn-secondary" type="button" style="height:40px;padding:0 16px;">SAVE ROUTINE</button>
+          <button id="btn-routine-start" class="btn-primary" type="button" style="height:40px;padding:0 22px;">&#9654; START ROUTINE</button>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <!-- ==================== PAUSE OVERLAY ==================== -->
+  <section id="screen-pause" class="screen-pause hidden" role="dialog" aria-modal="true" aria-label="Paused">
+    <div class="pause-card">
+      <div class="pause-eyebrow">TRAINING PAUSED</div>
+      <h2 class="pause-title">PAUSED</h2>
+      <div id="pause-routine-banner" class="mode-cat-tag hidden" style="margin-top:10px;align-self:center;"></div>
+      <div id="pause-progress" class="pause-telemetry mono" style="color:var(--on-surface);margin-top:10px;">
+        00:60 remaining &bull; 0 Hits &bull; 100.0% Acc
+      </div>
+      <div id="pause-telemetry" class="pause-telemetry mono" style="margin-top:8px;">
+        Valorant Default &bull; Sens 0.350
+      </div>
+
+      <div class="pause-divider"></div>
+
+      <div class="pause-actions">
+        <button id="btn-pause-resume" class="btn-primary" type="button">&#9654; RESUME (ESC)</button>
+        <button id="btn-pause-restart" class="btn-secondary" type="button">&#8635; RESTART SESSION</button>
+        <button id="btn-pause-setup" class="btn-secondary" type="button">CHANGE TRAINING MODE</button>
+        <button id="btn-pause-profiles" class="btn-secondary" type="button">LOADOUT &amp; SENSITIVITY</button>
+        <button id="btn-pause-settings" class="btn-secondary" type="button">SETTINGS</button>
+        <button id="btn-pause-menu" class="btn-destructive" type="button">MAIN MENU</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SESSION RESULTS ==================== -->
+  <section id="screen-results" class="screen-results hidden">
+    <header class="setup-header">
+      <div>
+        <div class="panel-kicker">SESSION COMPLETE</div>
+        <div style="display:flex;align-items:center;gap:10px;margin-top:2px;">
+          <h1 id="results-title" class="header-title">STATIC CLICKING &mdash; MEDIUM</h1>
+          <span id="res-pb-badge" class="pb-pill hidden">NEW PERSONAL BEST</span>
+        </div>
+      </div>
+
+      <div id="results-profile-badge" class="profile-summary-strip mono" style="padding:7px 14px;">
+        Valorant Default &bull; Sens 0.350
+      </div>
+    </header>
+
+    <main class="results-main">
+      <section class="results-kpi-row" aria-label="Session Metrics">
+        <article class="results-kpi-card is-highlight">
+          <span class="field-label">SCORE</span>
+          <div id="res-score" class="results-kpi-big mono">0</div>
+          <div id="res-duration-note" class="sens-sub mono">60s session</div>
+        </article>
+
+        <article class="results-kpi-card">
+          <span id="res-acc-label" class="field-label">ACCURACY</span>
+          <div id="res-acc" class="results-kpi-big mono">100.0%</div>
+          <div id="res-acc-sub" class="sens-sub">Precision target hit rate</div>
+        </article>
+
+        <article class="results-kpi-card">
+          <span id="res-hits-label" class="field-label">HITS / MISSES</span>
+          <div id="res-hits" class="results-kpi-big mono">0 / 0</div>
+          <div id="res-hits-sub" class="sens-sub mono">0 total shots</div>
+        </article>
+
+        <article class="results-kpi-card">
+          <span id="res-rt-label" class="field-label">AVG REACTION</span>
+          <div id="res-rt" class="results-kpi-big mono">-- ms</div>
+          <div id="res-rt-sub" class="sens-sub mono">Best: -- ms</div>
+        </article>
+      </section>
+
+      <article id="res-routine-section" class="panel-card hidden" style="padding:18px 20px;">
+        <div class="panel-head">
+          <span class="panel-kicker">ROUTINE STEP BREAKDOWN</span>
+          <span id="res-routine-meta" class="mono" style="font-size:12px;color:var(--lavender);"></span>
+        </div>
+        <div id="res-routine-steps" class="routine-res-list"></div>
+      </article>
+
+      <section id="results-bottom-grid" class="results-bottom-grid">
+        <article class="panel-card" style="padding:18px 20px;">
+          <div class="panel-head">
+            <span id="res-breakdown-title" class="panel-kicker">MODE BREAKDOWN</span>
+            <span id="res-tps-badge" class="mono" style="font-size:12px;color:var(--lavender);">0.00 targets/s</span>
+          </div>
+          <div id="res-mode-subgrid" class="results-subgrid"></div>
+        </article>
+
+        <article class="panel-card" style="padding:18px 20px; justify-content:space-between;">
+          <div>
+            <div class="panel-head">
+              <span class="panel-kicker">PROGRESS &amp; COMPARISON</span>
+              <span id="res-pb-summary" class="mono" style="font-size:11.5px;color:var(--lavender);">PB: --</span>
+            </div>
+            <div id="res-delta-row" class="delta-row"></div>
+            <div class="chart-box">
+              <svg id="res-trend-svg" viewBox="0 0 320 72" preserveAspectRatio="none"></svg>
+            </div>
+          </div>
+          <div id="res-save-note" class="mono" style="font-size:11.5px;color:var(--secondary);margin-top:10px;">
+            Saved to your session history
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="results-footer">
+      <button id="btn-results-menu" class="btn-secondary" type="button">MAIN MENU</button>
+      <button id="btn-results-history" class="btn-secondary" type="button">HISTORY</button>
+      <button id="btn-results-setup" class="btn-secondary" type="button">CHANGE MODE</button>
+      <button id="btn-results-retry" class="btn-primary" type="button">&#8635; RETRY</button>
+    </footer>
+  </section>
+
+  <!-- ==================== PROGRESS & SESSION HISTORY ==================== -->
+  <section id="screen-history" class="screen-history hidden">
+    <header class="setup-header">
+      <div class="profiles-header-left">
+        <button id="btn-history-back" class="btn-back submenu-back-btn" type="button">&#9664; BACK</button>
+        <div class="header-sep"></div>
+        <h1 class="header-title">PROGRESS &amp; HISTORY</h1>
+      </div>
+
+      <div class="history-filters">
+        <select id="hist-filter-mode" aria-label="Filter by mode"></select>
+        <select id="hist-filter-profile" aria-label="Filter by profile"></select>
+        <span id="hist-count-pill" class="mode-cat-tag mono">0 RUNS</span>
+      </div>
+    </header>
+
+    <main class="history-main">
+      <section aria-label="Personal Bests">
+        <div class="panel-head" style="margin-bottom:8px;">
+          <span class="panel-kicker">PERSONAL BESTS BY MODE</span>
+          <span style="font-size:11.5px;color:var(--secondary);">Highest recorded score per mode</span>
+        </div>
+        <div id="hist-pb-strip" class="pb-strip"></div>
+      </section>
+
+      <section class="history-analytics-single" aria-label="Accuracy Trend">
+        <article class="panel-card" style="padding:15px 18px;">
+          <div class="panel-head">
+            <span class="panel-kicker">RECENT ACCURACY TREND</span>
+            <span id="hist-trend-summary" class="mono" style="font-size:11.5px;color:var(--lavender);">--</span>
+          </div>
+          <div class="chart-box" style="height:110px;">
+            <svg id="hist-trend-svg" viewBox="0 0 640 92" preserveAspectRatio="none"></svg>
+          </div>
+        </article>
+      </section>
+
+      <section class="history-table-wrap" aria-label="Session History Log">
+        <table class="history-table">
+          <thead>
+            <tr>
+              <th>DATE</th>
+              <th>MODE</th>
+              <th>PROFILE</th>
+              <th>SCORE</th>
+              <th>ACCURACY</th>
+              <th>REACTION / TTK</th>
+              <th>PACE</th>
+            </tr>
+          </thead>
+          <tbody id="hist-table-body"></tbody>
+        </table>
+        <div id="hist-empty-note" class="history-empty hidden">
+          No recorded sessions match this filter yet. Complete a session to track progress and personal bests.
+        </div>
+      </section>
+    </main>
+  </section>
+
+  <!-- ==================== IMPORT/EXPORT MODAL ==================== -->
+  <div id="profile-io-modal" class="io-modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Import or Export">
+    <div class="io-modal-card">
+      <div class="io-modal-head">
+        <div>
+          <div id="profile-io-kicker" class="panel-kicker">IMPORT / EXPORT</div>
+          <h2 id="profile-io-title" class="config-title" style="margin-top:2px;">IMPORT OR EXPORT</h2>
+        </div>
+        <button id="btn-profile-io-close" class="btn-secondary" type="button" style="height:32px;padding:0 12px;font-size:11px;">CLOSE</button>
+      </div>
+      <p id="profile-io-desc" class="settings-row-desc">Choose a saved file or paste shared text below.</p>
+      <textarea id="profile-io-textarea" class="io-textarea" spellcheck="false" placeholder="Paste exported text here..."></textarea>
+      <div id="profile-io-feedback" class="status-text"></div>
+      <div class="io-modal-actions">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="btn-profile-io-browse" class="btn-secondary" type="button" style="height:36px;padding:0 14px;font-size:12px;">CHOOSE FILE</button>
+          <button id="btn-profile-io-copy" class="btn-secondary hidden" type="button" style="height:36px;padding:0 14px;font-size:12px;">COPY</button>
+        </div>
+        <button id="btn-profile-io-submit" class="btn-primary" type="button" style="height:36px;padding:0 18px;font-size:12px;">IMPORT</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SETTINGS & ABOUT ==================== -->
+  <section id="screen-settings" class="screen-settings hidden">
+    <header class="profiles-header">
+      <div class="profiles-header-left">
+        <button id="btn-settings-back" class="btn-back submenu-back-btn" type="button">&#9664; BACK</button>
+        <div class="header-sep"></div>
+        <h1 class="header-title">SETTINGS</h1>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button id="btn-settings-reset" class="btn-secondary" type="button" style="height:34px;padding:0 14px;font-size:11.5px;">RESTORE DEFAULTS</button>
+      </div>
+    </header>
+
+    <div class="settings-workspace">
+      <aside class="panel-card" style="padding:14px;">
+        <div class="panel-head">
+          <span class="panel-kicker">CATEGORIES</span>
+        </div>
+        <nav class="settings-nav" aria-label="Settings Categories">
+          <button class="settings-tab-btn is-active" data-stab="graphics" type="button"><span>DISPLAY &amp; F3</span><span>&#8250;</span></button>
+          <button class="settings-tab-btn" data-stab="performance" type="button"><span>PERFORMANCE</span><span>&#8250;</span></button>
+          <button class="settings-tab-btn" data-stab="audio" type="button"><span>AUDIO &amp; UI SFX</span><span>&#8250;</span></button>
+          <button class="settings-tab-btn" data-stab="hud" type="button"><span>ARENA HUD &amp; ARMS</span><span>&#8250;</span></button>
+          <button class="settings-tab-btn" data-stab="about" type="button"><span>ABOUT &amp; SUPPORT</span><span>&#8250;</span></button>
+        </nav>
+      </aside>
+
+      <section class="panel-card settings-content-card" style="padding:18px 20px;gap:12px;">
+        <div id="settings-alert-banner" class="settings-alert hidden"></div>
+        <div id="perf-restart-banner" class="restart-caution-banner hidden">
+          <div class="restart-caution-copy">
+            <div class="restart-caution-title">&#9888; Restart Required</div>
+            <div id="perf-restart-desc" class="restart-caution-desc">Hardware changes are saved. Caution: pressing Restart App exits any active session and relaunches AimRituals immediately.</div>
+          </div>
+          <button id="btn-perf-restart" class="btn-restart-danger" type="button" title="Caution: closes AimRituals immediately and relaunches with saved hardware settings">Restart App</button>
+        </div>
+
+        <div class="settings-scroll">
+          <!-- TAB 1: GRAPHICS & F3 -->
+          <div id="stab-graphics" class="settings-tab-panel" style="display:flex;flex-direction:column;gap:14px;">
+            <div class="settings-section">
+              <div class="settings-section-title">DISPLAY &amp; FRAME PACING</div>
+              <div class="settings-grid-2">
+                <div class="field-group">
+                  <label class="field-label" for="set-resolution">WINDOW RESOLUTION</label>
+                  <select id="set-resolution"></select>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="set-fps-cap">FPS CAP</label>
+                  <select id="set-fps-cap"></select>
+                </div>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">Borderless Fullscreen (F11 / Alt+Enter)</div>
+                  <div class="settings-row-desc">Fill monitor without borders; off uses a resizable window.</div>
+                </div>
+                <button id="sw-fullscreen" class="toggle-switch" type="button" role="switch" aria-checked="false">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">OFF</span>
+                </button>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">VSync</div>
+                  <div class="settings-row-desc">Lock frame output to monitor refresh to eliminate tearing.</div>
+                </div>
+                <button id="sw-vsync" class="toggle-switch" type="button" role="switch" aria-checked="false">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">OFF</span>
+                </button>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">Menu &amp; Overlay Scale</div>
+                  <div class="settings-row-desc">Multiplier scale for menus and overlays (0.5x to 4x).</div>
+                </div>
+                <select id="set-ui-scale" style="min-width:165px;"></select>
+              </div>
+            </div>
+
+            <div class="settings-section">
+              <div class="settings-section-title">IN-GAME F3 CORNER OVERLAY</div>
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">Overlay Mode (F3)</div>
+                  <div class="settings-row-desc">Show top-left FPS and stats inside the 3D arena only.</div>
+                </div>
+                <div class="segmented-group">
+                  <button class="seg-btn fps-mode-btn" data-mode="off" type="button">Off</button>
+                  <button class="seg-btn fps-mode-btn" data-mode="live" type="button">Live Only</button>
+                  <button class="seg-btn fps-mode-btn" data-mode="detailed" type="button">Detailed</button>
+                </div>
+              </div>
+
+              <div class="field-label" style="margin-top:4px;">DETAILED MODE METRICS</div>
+              <div class="check-grid">
+                <button id="chip-fps-minmax" class="toggle-chip" type="button">
+                  <span>Min / Avg / Max FPS</span>
+                  <span id="sw-fps-minmax" class="toggle-switch is-compact" role="switch" aria-checked="true"><span class="toggle-track"><span class="toggle-thumb"></span></span></span>
+                </button>
+                <button id="chip-fps-framems" class="toggle-chip" type="button">
+                  <span>Frame Time</span>
+                  <span id="sw-fps-framems" class="toggle-switch is-compact" role="switch" aria-checked="true"><span class="toggle-track"><span class="toggle-thumb"></span></span></span>
+                </button>
+                <button id="chip-fps-inputms" class="toggle-chip" type="button">
+                  <span>Input Delay</span>
+                  <span id="sw-fps-inputms" class="toggle-switch is-compact" role="switch" aria-checked="true"><span class="toggle-track"><span class="toggle-thumb"></span></span></span>
+                </button>
+                <button id="chip-fps-cpu" class="toggle-chip" type="button">
+                  <span>CPU Usage</span>
+                  <span id="sw-fps-cpu" class="toggle-switch is-compact" role="switch" aria-checked="true"><span class="toggle-track"><span class="toggle-thumb"></span></span></span>
+                </button>
+                <button id="chip-fps-ram" class="toggle-chip" type="button">
+                  <span>Memory Usage</span>
+                  <span id="sw-fps-ram" class="toggle-switch is-compact" role="switch" aria-checked="true"><span class="toggle-track"><span class="toggle-thumb"></span></span></span>
+                </button>
+                <button id="chip-fps-gpu" class="toggle-chip" type="button">
+                  <span>Graphics Card</span>
+                  <span id="sw-fps-gpu" class="toggle-switch is-compact" role="switch" aria-checked="true"><span class="toggle-track"><span class="toggle-thumb"></span></span></span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: PERFORMANCE -->
+          <div id="stab-performance" class="settings-tab-panel hidden" style="display:flex;flex-direction:column;gap:14px;">
+            <div class="settings-section">
+              <div class="settings-section-title">QUALITY PRESETS</div>
+              <div id="perf-parity-box" class="parity-card" style="margin-bottom:8px;">
+                <div class="parity-head">
+                  <span class="field-label" style="margin:0;">PERFORMANCE CHECK</span>
+                  <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                    <button id="btn-perf-parity-reset" class="btn-secondary parity-reset-btn hidden" type="button">RESTORE</button>
+                    <button id="btn-perf-parity-ignoreall" class="btn-secondary parity-ignore-all hidden" type="button">IGNORE ALL</button>
+                    <button id="btn-perf-parity-fixall" class="btn-secondary parity-fix-all hidden" type="button">FIX ALL</button>
+                    <span id="perf-parity-badge" class="parity-badge">CHECKING</span>
+                  </div>
+                </div>
+                <div id="perf-parity-list" class="parity-list"></div>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">Quality Profile</span>
+                    <span class="perf-impact is-high"><span class="impact-bars"><i></i><i></i><i></i></span><span>Overall</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="presets" aria-label="About Quality Profile">i</button>
+                  </div>
+                  <div class="settings-row-desc">One-click presets from Potato (max FPS) to Ultra.</div>
+                </div>
+                <div class="segmented-group">
+                  <button id="btn-perf-preset-potato" class="seg-btn" type="button">Potato</button>
+                  <button id="btn-perf-preset-low" class="seg-btn" type="button">Low</button>
+                  <button id="btn-perf-preset-medium" class="seg-btn" type="button">Medium</button>
+                  <button id="btn-perf-preset-high" class="seg-btn" type="button">High</button>
+                  <button id="btn-perf-preset-ultra" class="seg-btn" type="button">Ultra</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="settings-section">
+              <div class="settings-section-title">BACKGROUND &amp; POWER</div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">Background FPS Limit (15 FPS)</span>
+                    <span class="perf-impact is-save"><span class="impact-bars"><i></i><i></i><i></i></span><span>Power Save</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="bg_cap" aria-label="About Background FPS Limit">i</button>
+                  </div>
+                  <div class="settings-row-desc">Lower FPS to 15 when minimized or Alt+Tabbed.</div>
+                </div>
+                <button id="sw-perf-bg-cap" class="toggle-switch" type="button" role="switch" aria-checked="true">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">ON</span>
+                </button>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">Menu Memory Saver</span>
+                    <span class="perf-impact is-save"><span class="impact-bars"><i></i><i></i><i></i></span><span>Saves RAM</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="webview_low" aria-label="About Menu Memory Saver">i</button>
+                  </div>
+                  <div class="settings-row-desc">Free menu memory while playing (may add a brief pause when pressing Esc).</div>
+                </div>
+                <button id="sw-perf-webview-low" class="toggle-switch" type="button" role="switch" aria-checked="false">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">OFF</span>
+                </button>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">Detailed Overlay Stats</span>
+                    <span class="perf-impact is-low"><span class="impact-bars"><i></i><i></i><i></i></span><span>Low Impact</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="telemetry" aria-label="About Detailed Overlay Stats">i</button>
+                  </div>
+                  <div class="settings-row-desc">Measure CPU and memory usage for the detailed F3 overlay.</div>
+                </div>
+                <button id="sw-perf-telemetry" class="toggle-switch" type="button" role="switch" aria-checked="true">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">ON</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="settings-section">
+              <div class="settings-section-title">HARDWARE (REQUIRES RESTART)</div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">Graphics Card (Restart)</span>
+                    <span class="perf-impact is-high"><span class="impact-bars"><i></i><i></i><i></i></span><span>Hardware</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="gpu" aria-label="About Graphics Card">i</button>
+                  </div>
+                  <div class="settings-row-desc">Choose between Power Saving, High Performance, or a specific card.</div>
+                </div>
+                <select id="set-perf-gpu" style="min-width:230px;max-width:300px;"></select>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">Multi-Core CPU Support (Restart)</span>
+                    <span class="perf-impact is-high"><span class="impact-bars"><i></i><i></i><i></i></span><span>CPU</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="mt" aria-label="About Multi-Core CPU Support">i</button>
+                  </div>
+                  <div class="settings-row-desc">Use multiple CPU cores for smoother performance.</div>
+                </div>
+                <button id="sw-perf-mt" class="toggle-switch" type="button" role="switch" aria-checked="true">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">ON</span>
+                </button>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">CPU Thread Limit (Restart)</span>
+                    <span class="perf-impact is-med"><span class="impact-bars"><i></i><i></i><i></i></span><span>CPU</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="threads" aria-label="About CPU Thread Limit">i</button>
+                  </div>
+                  <div class="settings-row-desc">Limit CPU threads to reduce laptop heat, or leave on Auto.</div>
+                </div>
+                <select id="set-perf-threads" style="min-width:170px;"></select>
+              </div>
+            </div>
+
+            <div class="settings-section">
+              <div class="settings-section-title">VISUAL QUALITY &amp; RESPONSE</div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">Edge Smoothing (MSAA)</span>
+                    <span class="perf-impact is-high"><span class="impact-bars"><i></i><i></i><i></i></span><span>High Impact</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="msaa" aria-label="About Edge Smoothing">i</button>
+                  </div>
+                  <div class="settings-row-desc">Smooths jagged edges on targets (Off gives the highest FPS).</div>
+                </div>
+                <div class="segmented-group">
+                  <button class="seg-btn perf-msaa-btn" data-msaa="off" type="button">Off</button>
+                  <button class="seg-btn perf-msaa-btn" data-msaa="2x" type="button">2x</button>
+                  <button class="seg-btn perf-msaa-btn" data-msaa="4x" type="button">4x</button>
+                  <button class="seg-btn perf-msaa-btn" data-msaa="8x" type="button">8x</button>
+                </div>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">Target Smoothness</span>
+                    <span class="perf-impact is-low"><span class="impact-bars"><i></i><i></i><i></i></span><span>Low Impact</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="mesh" aria-label="About Target Smoothness">i</button>
+                  </div>
+                  <div class="settings-row-desc">Roundness detail on target spheres. Low runs fastest.</div>
+                </div>
+                <div class="segmented-group">
+                  <button class="seg-btn perf-mesh-btn" data-qual="low" type="button">Low</button>
+                  <button class="seg-btn perf-mesh-btn" data-qual="medium" type="button">Medium</button>
+                  <button class="seg-btn perf-mesh-btn" data-qual="high" type="button">High</button>
+                </div>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">Arena Lighting</span>
+                    <span class="perf-impact is-low"><span class="impact-bars"><i></i><i></i><i></i></span><span>Low Impact</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="lighting" aria-label="About Arena Lighting">i</button>
+                  </div>
+                  <div class="settings-row-desc">Very Low uses flat colors for max FPS; higher levels add depth shading.</div>
+                </div>
+                <div class="segmented-group">
+                  <button class="seg-btn perf-lighting-btn" data-light="very_low" type="button">Very Low</button>
+                  <button class="seg-btn perf-lighting-btn" data-light="low" type="button">Low</button>
+                  <button class="seg-btn perf-lighting-btn" data-light="medium" type="button">Medium</button>
+                  <button class="seg-btn perf-lighting-btn" data-light="high" type="button">High</button>
+                </div>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">Render Resolution</span>
+                    <span class="perf-impact is-high"><span class="impact-bars"><i></i><i></i><i></i></span><span>High Impact</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="render_scale" aria-label="About Render Resolution">i</button>
+                  </div>
+                  <div class="settings-row-desc">Scale 3D resolution for higher FPS while keeping menus and your crosshair crisp.</div>
+                </div>
+                <div class="segmented-group">
+                  <button class="seg-btn perf-scale-btn" data-scale="50" type="button">50%</button>
+                  <button class="seg-btn perf-scale-btn" data-scale="67" type="button">67%</button>
+                  <button class="seg-btn perf-scale-btn" data-scale="75" type="button">75%</button>
+                  <button class="seg-btn perf-scale-btn" data-scale="85" type="button">85%</button>
+                  <button class="seg-btn perf-scale-btn" data-scale="100" type="button">100%</button>
+                </div>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title-row">
+                    <span class="settings-row-title">Input Delay Balance (Restart)</span>
+                    <span class="perf-impact is-med"><span class="impact-bars"><i></i><i></i><i></i></span><span>Response</span></span>
+                    <button class="info-tip-btn" type="button" data-perf-tip="latency" aria-label="About Input Delay Balance">i</button>
+                  </div>
+                  <div class="settings-row-desc">1 gives lowest mouse delay; 2 is balanced; 3 smooths stutters.</div>
+                </div>
+                <div class="segmented-group">
+                  <button class="seg-btn perf-latency-btn" data-lat="1" type="button">1 (Snappy)</button>
+                  <button class="seg-btn perf-latency-btn" data-lat="2" type="button">2 (Default)</button>
+                  <button class="seg-btn perf-latency-btn" data-lat="3" type="button">3 (Smooth)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: AUDIO -->
+          <div id="stab-audio" class="settings-tab-panel hidden" style="display:flex;flex-direction:column;gap:14px;">
+            <div class="settings-section">
+              <div class="settings-section-title">SOUND LEVELS &amp; CUES</div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">Mute All Audio</div>
+                  <div class="settings-row-desc">Silence all hit, miss, and spawn sound effects.</div>
+                </div>
+                <button id="sw-audio-muted" class="toggle-switch" type="button" role="switch" aria-checked="false">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">OFF</span>
+                </button>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">Target Spawn Sound Cue</div>
+                  <div class="settings-row-desc">Play a brief tone when a new orb appears.</div>
+                </div>
+                <button id="sw-spawn-cue" class="toggle-switch" type="button" role="switch" aria-checked="true">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">ON</span>
+                </button>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">Menu &amp; UI Sound Effects</div>
+                  <div class="settings-row-desc">Play subtle sound effects when clicking buttons and switches.</div>
+                </div>
+                <button id="sw-audio-ui-sfx" class="toggle-switch" type="button" role="switch" aria-checked="true">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">ON</span>
+                </button>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="set-audio-master">MASTER VOLUME</label>
+                <div class="slider-inline">
+                  <input id="set-audio-master" class="violet-slider" type="range" min="0" max="100" step="1" />
+                  <span id="val-audio-master" class="slider-val-pill mono">85%</span>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="set-audio-hit">HIT SOUND VOLUME</label>
+                <div class="slider-inline">
+                  <input id="set-audio-hit" class="violet-slider" type="range" min="0" max="100" step="1" />
+                  <span id="val-audio-hit" class="slider-val-pill mono">90%</span>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="set-audio-miss">MISS / WHIFF VOLUME</label>
+                <div class="slider-inline">
+                  <input id="set-audio-miss" class="violet-slider" type="range" min="0" max="100" step="1" />
+                  <span id="val-audio-miss" class="slider-val-pill mono">55%</span>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="set-audio-spawn">TARGET SPAWN CUE VOLUME</label>
+                <div class="slider-inline">
+                  <input id="set-audio-spawn" class="violet-slider" type="range" min="0" max="100" step="1" />
+                  <span id="val-audio-spawn" class="slider-val-pill mono">22%</span>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="set-audio-ui-sfx">UI MENU SOUND VOLUME</label>
+                <div class="slider-inline">
+                  <input id="set-audio-ui-sfx" class="violet-slider" type="range" min="0" max="100" step="1" />
+                  <span id="val-audio-ui-sfx" class="slider-val-pill mono">55%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 4: ARENA HUD & ARMS -->
+          <div id="stab-hud" class="settings-tab-panel hidden" style="display:flex;flex-direction:column;gap:14px;">
+            <div class="settings-section">
+              <div class="settings-section-title">ARENA HUD OVERLAYS</div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">Clean Arena Mode</div>
+                  <div class="settings-row-desc">Hide top timer and score pill while training.</div>
+                </div>
+                <button id="sw-clean-mode" class="toggle-switch" type="button" role="switch" aria-checked="false">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">OFF</span>
+                </button>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">Top Session Pill</div>
+                  <div class="settings-row-desc">Show live timer, hits, accuracy, and score bar.</div>
+                </div>
+                <button id="sw-session-pill" class="toggle-switch" type="button" role="switch" aria-checked="true">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">ON</span>
+                </button>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">Center Crosshair</div>
+                  <div class="settings-row-desc">Show your center aiming reticle in the 3D arena (customize under LOADOUT).</div>
+                </div>
+                <button id="sw-xhair-visible" class="toggle-switch" type="button" role="switch" aria-checked="true">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">ON</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="settings-section">
+              <div class="settings-section-title">FIRST-PERSON 3D VIEWMODEL</div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">3D Arm Model</div>
+                  <div class="settings-row-desc">Display first-person arm and pistol; off boosts FPS.</div>
+                </div>
+                <button id="sw-vm-visible" class="toggle-switch" type="button" role="switch" aria-checked="true">
+                  <span class="toggle-track"><span class="toggle-thumb"></span></span>
+                  <span class="toggle-label">ON</span>
+                </button>
+              </div>
+
+              <div class="settings-row">
+                <div class="settings-row-info">
+                  <div class="settings-row-title">Arm Side</div>
+                  <div class="settings-row-desc">Place the weapon model on your right or left side.</div>
+                </div>
+                <div class="segmented-group">
+                  <button id="btn-vm-right" class="seg-btn" type="button">Right-Handed</button>
+                  <button id="btn-vm-left" class="seg-btn" type="button">Left-Handed</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="settings-section" style="flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
+              <span class="settings-row-desc" style="font-size:12px;">Looking for Crosshair/Arena visuals or Countdown timing?</span>
+              <div style="display:flex;gap:8px;">
+                <button id="btn-hud-jump-loadout" class="btn-secondary" type="button" style="height:30px;padding:0 12px;font-size:10.5px;">OPEN LOADOUT &rarr;</button>
+                <button id="btn-hud-jump-training" class="btn-secondary" type="button" style="height:30px;padding:0 12px;font-size:10.5px;">OPEN TRAINING &rarr;</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 5: ABOUT -->
+          <div id="stab-about" class="settings-tab-panel hidden" style="display:flex;flex-direction:column;gap:14px;">
+            <div class="settings-section">
+              <div class="settings-section-title">ABOUT AIMRITUALS</div>
+              <p class="settings-row-desc" style="font-size:13px;line-height:1.5;color:var(--on-surface);">
+                AimRituals is a fast, offline 3D aim trainer built for raw mouse input, accurate sensitivity matching across games, and smooth high-FPS play on any PC.
+              </p>
+              <div class="about-kv-list">
+                <div class="about-kv-row"><span class="about-kv-key">Created By</span><span id="about-creator" class="about-kv-val mono">aaluMotaBhaalu</span></div>
+                <div class="about-kv-row"><span class="about-kv-key">Version</span><span id="about-version" class="about-kv-val mono">1.0.0</span></div>
+                <div class="about-kv-row"><span class="about-kv-key">Save Data</span><span id="about-data-dir" class="about-kv-val mono">Saved locally on this PC</span></div>
+              </div>
+            </div>
+
+            <div class="settings-section">
+              <div class="settings-section-title">SUPPORT &amp; TROUBLESHOOTING</div>
+              <p class="settings-row-desc" style="font-size:12px;margin-bottom:8px;color:var(--secondary);">
+                If AimRituals helps sharpen your aim, consider supporting future updates and new training drills.
+              </p>
+              <div id="about-crash-notice" class="settings-alert hidden" style="margin-bottom:8px;"></div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+                <button id="btn-about-support" class="btn-support" type="button" style="height:36px;padding:0 16px;font-size:11.5px;">&#9829; SUPPORT ON KO-FI</button>
+                <button id="btn-about-open-logs" class="btn-secondary" type="button" style="height:36px;padding:0 14px;font-size:11.5px;">OPEN LOGS FOLDER</button>
+                <button id="btn-about-copy-sysinfo" class="btn-secondary" type="button" style="height:36px;padding:0 14px;font-size:11.5px;">COPY SYSTEM INFO</button>
+                <span id="about-status" class="status-text" style="margin:0;"></span>
+              </div>
+            </div>
+
+            <div class="settings-section">
+              <div class="settings-section-title">SHORTCUTS</div>
+              <div class="about-kv-list">
+                <div class="about-kv-row"><span class="about-kv-key">Pause / Resume / Back</span><span class="about-kv-val mono">Esc</span></div>
+                <div class="about-kv-row"><span class="about-kv-key">Cycle FPS Corner Overlay Mode</span><span class="about-kv-val mono">F3</span></div>
+                <div class="about-kv-row"><span class="about-kv-key">Toggle Borderless Fullscreen</span><span class="about-kv-val mono">F11 / Alt+Enter</span></div>
+                <div class="about-kv-row"><span class="about-kv-key">Arena Theme / Pattern / Sky / Room</span><span class="about-kv-val mono">Alt+1..4 / Alt+P / Alt+K / Alt+V</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <div id="perf-info-tooltip" class="perf-tooltip hidden" role="tooltip" aria-hidden="true">
+    <div class="perf-tooltip-head">
+      <span id="perf-tip-title" class="perf-tooltip-title"></span>
+      <span id="perf-tip-impact" class="perf-impact"></span>
+    </div>
+    <div id="perf-tip-body" class="perf-tooltip-body"></div>
+    <div class="perf-tooltip-meta">
+      <span id="perf-tip-cost"></span>
+      <span id="perf-tip-apply"></span>
+    </div>
+  </div>

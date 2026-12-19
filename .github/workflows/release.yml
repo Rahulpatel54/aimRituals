@@ -1,0 +1,90 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package-windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+
+      - name: Cache Cargo dependencies
+        uses: Swatinem/rust-cache@v2
+
+      - name: Verify tag matches Cargo.toml version
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        run: |
+          $tagVer = "${{ github.ref_name }}".TrimStart('v')
+          $cargoToml = Get-Content Cargo.toml -Raw
+          if ($cargoToml -match '(?m)^version\s*=\s*"([^"]+)"') {
+            $crateVer = $Matches[1]
+            if ($tagVer -ne $crateVer) {
+              throw "Tag version ($tagVer) does not match Cargo.toml version ($crateVer). Bump Cargo.toml first."
+            }
+          }
+
+      - name: Verify formatting and Clippy
+        run: |
+          cargo fmt --all -- --check
+          cargo clippy --all-targets --locked -- -D warnings
+
+      - name: Run test suite
+        run: cargo test --all-targets --locked
+
+      - name: Build release binary
+        env:
+          CARGO_PROFILE_RELEASE_LTO: fat
+        run: cargo build --release --locked
+
+      - name: Install Inno Setup 6
+        run: choco install innosetup -y --no-progress
+
+      - name: Package Portable ZIP, Installer, Checksums & Manifests
+        shell: pwsh
+        run: |
+          .\scripts\package-release.ps1 -RepoUrl "${{ github.server_url }}/${{ github.repository }}"
+
+      - name: Smoke test extracted portable binary
+        shell: pwsh
+        run: |
+          $zip = Get-ChildItem dist\AimRituals-v*-win64-portable.zip | Select-Object -First 1
+          Expand-Archive $zip.FullName -DestinationPath dist\_ci_smoke -Force
+          Test-Path dist\_ci_smoke\AimRituals\aimrituals.exe
+          Test-Path dist\_ci_smoke\AimRituals\FIRST_LAUNCH.txt
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: AimRituals-windows-x64-${{ github.ref_name }}
+          path: |
+            dist/AimRituals-v*-win64-portable.zip
+            dist/AimRituals-v*-win64.exe
+            dist/aimrituals-setup-v*-win64.exe
+            dist/SHA256SUMS.txt
+          retention-days: 14
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            dist/AimRituals-v*-win64-portable.zip
+            dist/AimRituals-v*-win64.exe
+            dist/aimrituals-setup-v*-win64.exe
+            dist/SHA256SUMS.txt

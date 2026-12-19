@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report a crash, input glitch, UI issue, or incorrect sensitivity math
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the unexpected behavior clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open AimRituals
+        2. Go to ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: sysinfo
+    attributes:
+      label: Environment & System Info
+      description: Version, Windows version, GPU (or paste from Settings -> Copy System Info), monitor resolution/refresh rate.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log snippet (optional)
+      description: Check `%APPDATA%\AimRituals\logs\` or `last_crash.txt` (omit any sensitive local paths).

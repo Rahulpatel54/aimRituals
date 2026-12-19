@@ -1,0 +1,22 @@
+name: Feature Request
+description: Suggest a new training mode, game converter, UI improvement, or performance idea
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or goal
+      description: What aim-training workflow or missing capability would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you imagine this working in AimRituals.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or context
+      description: Any references from other aim trainers or competitive games.

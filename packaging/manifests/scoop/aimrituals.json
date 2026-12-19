@@ -1,0 +1,31 @@
+{
+  "version": "${VERSION}",
+  "description": "Lightweight, offline-first native 3D FPS aim trainer for Windows",
+  "homepage": "${REPO_URL}",
+  "license": "Proprietary",
+  "architecture": {
+    "64bit": {
+      "url": "${REPO_URL}/releases/download/v${VERSION}/AimRituals-v${VERSION}-win64-portable.zip",
+      "hash": "${PORTABLE_ZIP_SHA256}",
+      "extract_dir": "AimRituals"
+    }
+  },
+  "bin": "aimrituals.exe",
+  "shortcuts": [
+    [
+      "aimrituals.exe",
+      "AimRituals"
+    ]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "${REPO_URL}/releases/download/v$version/AimRituals-v$version-win64-portable.zip"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  }
+}

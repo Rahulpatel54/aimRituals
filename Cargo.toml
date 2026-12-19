@@ -1,0 +1,73 @@
+[package]
+name = "aimrituals"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.98"
+authors = ["aaluMotaBhaalu"]
+description = "Lightweight, offline-first native 3D FPS aim-training application"
+readme = "README.md"
+license-file = "LICENSE"
+publish = false
+keywords = ["aim-trainer", "fps", "bevy", "gaming", "calibration"]
+categories = ["games"]
+
+[dependencies]
+# Surgical Bevy 0.20.1 sub-features: skips unused glTF, scenes, animation, gizmos, picking, gamepads, and image codecs
+bevy = { version = "=0.20.1", default-features = false, features = [
+    "std",
+    "async_executor",
+    "multi_threaded",
+    "reflect_auto_register",
+    "bevy_asset",
+    "bevy_log",
+    "bevy_state",
+    "bevy_window",
+    "bevy_winit",
+    "keyboard",
+    "mouse",
+    "bevy_color",
+    "bevy_image",
+    "bevy_mesh",
+    "bevy_camera",
+    "bevy_light",
+    "bevy_shader",
+    "bevy_material",
+    "bevy_render",
+    "bevy_core_pipeline",
+    "bevy_pbr",
+    "bevy_text",
+    "default_font",
+    "bevy_ui",
+    "bevy_ui_render",
+    "bevy_audio",
+    "vorbis",
+] }
+wry = { version = "0.58.2", default-features = false, features = ["os-webview"] }
+
+# Logging & diagnostics
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+tracing-appender = "0.2"
+sysinfo = { version = "0.39", default-features = false, features = ["system"] }
+
+# Serialization, clipboard & error handling
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+thiserror = "2.0"
+anyhow = "1.0"
+dirs = "6.0"
+arboard = { version = "3.7", default-features = false }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"
