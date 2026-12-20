@@ -5,22 +5,26 @@ Publisher: aaluMotaBhaalu
 PublisherUrl: ${REPO_URL}
 PublisherSupportUrl: ${REPO_URL}/issues
 PackageName: AimRituals
-PackageUrl: ${REPO_URL}
+PackageUrl: https://rahulpatel54.github.io/aimRituals/
 License: Proprietary
-ShortDescription: Lightweight, offline-first native 3D FPS aim trainer for Windows.
+LicenseUrl: ${REPO_URL}/blob/main/LICENSE
+ShortDescription: Offline 3D VALORANT aim trainer for Windows iGPU and potato PCs.
 Description: >-
-  AimRituals is a lightweight, offline-first 3D FPS aim-training application built
-  in Rust with Bevy and Edge WebView2 by aaluMotaBhaalu. Features unaccelerated raw mouse input,
-  exact cm/360 cross-game sensitivity conversion, local VALORANT config import, 11 training modes,
-  multi-step routines, local analytics, and low-spec integrated GPU presets.
+  AimRituals Aim Trainer is a lightweight, 100% offline 3D FPS aim-training application
+  built in Rust with Bevy and Edge WebView2 by aaluMotaBhaalu. Designed for VALORANT players
+  on integrated graphics (iGPU) and low-spec PCs, featuring unaccelerated raw Win32 mouse input,
+  exact cm/360 cross-game sensitivity conversion, local RiotUserSettings.ini import,
+  0.105 m Bot Head sizing, 11 training modes, multi-step routines, and local analytics.
 Moniker: aimrituals
 Tags:
+  - valorant
   - aim-trainer
+  - igpu
+  - potato-pc
   - fps
   - gaming
-  - rust
-  - bevy
   - offline
+  - raw-input
 ReleaseNotesUrl: ${REPO_URL}/releases/tag/v${VERSION}
 ManifestType: defaultLocale
 ManifestVersion: 1.9.0

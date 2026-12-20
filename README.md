@@ -1,11 +1,13 @@
 <div align="center">
 
-# AimRituals
+# AimRituals — Offline iGPU VALORANT Aim Trainer
 
-**A fast, offline-first, native 3D FPS aim trainer for Windows — created by aaluMotaBhaalu.**  
-Built for integrated graphics, instant cold launches, and true muscle-memory accuracy — zero accounts, zero telemetry, zero bloat.
+**AimRituals Aim Trainer is a lightweight, 100% offline Windows 3D FPS aim trainer built for VALORANT players on integrated graphics (iGPU) and potato PCs — created by aaluMotaBhaalu.**  
+Single portable `.exe`, instant cold launches, raw Win32 mouse input, `RiotUserSettings.ini` import, and `0.105 m` VALORANT Bot Head precision — zero accounts, zero telemetry, zero bloat.
 
-![AimRituals UI Preview](.github/assets/dashboard.png)
+[Download Latest Release (Windows x64)](https://github.com/Rahulpatel54/aimRituals/releases/latest) · [Official Website](https://rahulpatel54.github.io/aimRituals/) · [Release Notes](RELEASE_NOTES.md)
+
+![AimRituals offline iGPU VALORANT aim trainer dashboard](.github/assets/dashboard.png)
 
 </div>
 
@@ -122,7 +124,24 @@ If something goes wrong or you want to share diagnostics:
 
 ---
 
+## Frequently Asked Questions (VALORANT & iGPU Training)
+
+**Is AimRituals safe to use alongside VALORANT and Riot Vanguard?**  
+Yes. AimRituals is a standalone offline aim trainer that never hooks, modifies, or interacts with the VALORANT game process or memory. Its optional `RiotUserSettings.ini` import only reads your local configuration file when you click Import.
+
+**How does AimRituals run well on integrated graphics (iGPU) and potato PCs?**  
+Instead of heavy game-engine post-processing or browser WebGL overhead, AimRituals uses custom analytical arena shaders, zero-PBR target rendering, `50%–100%` internal 3D render scaling, and a one-click `Potato` preset in **Settings → Performance**.
+
+**Why use AimRituals instead of Aimlabs, KovaaK's, or browser trainers?**  
+Aimlabs and KovaaK's require Steam and gigabytes of disk space; browser trainers depend on browser tabs and WebGL scheduling. AimRituals ships as one portable offline Windows executable with native Win32 `WM_INPUT` mouse capture, `103°` VALORANT FOV parity, and `0.105 m` VALORANT Bot Head sizing.
+
+**Can I run AimRituals without installing anything or having internet access?**  
+Yes. Extract `AimRituals-vX.Y.Z-win64-portable.zip` to any folder or USB drive and launch `aimrituals.exe` completely offline.
+
+---
+
 ## Release Notes & Creator
 
 - **Created By:** aaluMotaBhaalu *(Support optional via **About & Support** inside Settings)*
 - **Release Notes:** See [RELEASE_NOTES.md](RELEASE_NOTES.md)
+- **License:** Freeware EULA — see [LICENSE](LICENSE)

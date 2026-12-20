@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AimRituals — Offline iGPU VALORANT Aim Trainer (Free Windows .exe)</title>
+  <meta name="description" content="AimRituals Aim Trainer is a lightweight, 100% offline 3D VALORANT aim trainer for Windows iGPU and potato PCs. Single portable .exe, raw mouse input, RiotUserSettings.ini import, and 0.105 m bot-head scale.">
+  <meta name="keywords" content="AimRituals, AimRituals aim trainer, iGPU VALORANT aim trainer, offline VALORANT aim trainer, potato PC aim trainer, VALORANT raw input trainer, cm/360 converter">
+  <meta name="author" content="aaluMotaBhaalu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://rahulpatel54.github.io/aimRituals/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AimRituals Aim Trainer">
+  <meta property="og:title" content="AimRituals — Offline iGPU VALORANT Aim Trainer">
+  <meta property="og:description" content="Lightweight, 100% offline native 3D VALORANT aim trainer for Windows integrated graphics (iGPU) and low-spec PCs. Zero accounts, zero telemetry, single portable .exe.">
+  <meta property="og:url" content="https://rahulpatel54.github.io/aimRituals/">
+  <meta property="og:image" content="https://rahulpatel54.github.io/aimRituals/assets/dashboard.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AimRituals — Offline iGPU VALORANT Aim Trainer">
+  <meta name="twitter:description" content="Single-file offline 3D VALORANT aim trainer built in Rust for integrated graphics and potato PCs. Raw Win32 mouse input, RiotUserSettings.ini import, 11 modes.">
+  <meta name="twitter:image" content="https://rahulpatel54.github.io/aimRituals/assets/dashboard.png">
+
+  <link rel="icon" type="image/x-icon" href="assets/aimrituals.ico">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AimRituals",
+    "alternateName": ["AimRituals Aim Trainer", "AimRituals VALORANT Aim Trainer"],
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "softwareVersion": "1.0.0",
+    "license": "https://github.com/Rahulpatel54/aimRituals/blob/main/LICENSE",
+    "url": "https://rahulpatel54.github.io/aimRituals/",
+    "downloadUrl": "https://github.com/Rahulpatel54/aimRituals/releases/latest",
+    "codeRepository": "https://github.com/Rahulpatel54/aimRituals",
+    "author": {
+      "@type": "Person",
+      "name": "aaluMotaBhaalu"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "AimRituals Aim Trainer is a free, 100% offline native 3D VALORANT aim trainer built in Rust for Windows integrated graphics (iGPU) and potato PCs, featuring raw Win32 mouse input, RiotUserSettings.ini import, 0.105 m VALORANT Bot Head sizing, and 11 training modes.",
+    "screenshot": "https://rahulpatel54.github.io/aimRituals/assets/dashboard.png",
+    "featureList": [
+      "100% offline single portable Windows executable with zero accounts or telemetry",
+      "Analytical low-overhead 3D rendering with 50% to 100% render scale and Potato preset for iGPUs",
+      "Raw Win32 WM_INPUT mouse capture with cm/360 and 103-degree VALORANT FOV parity",
+      "One-click local RiotUserSettings.ini sensitivity import and 0.105 m Bot Head target preset",
+      "11 aim training modes and 5 curated multi-step routines plus custom routine builder"
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is AimRituals safe to use with VALORANT and Riot Vanguard?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. AimRituals is an independent, offline 3D aim trainer that never hooks, modifies, or injects into VALORANT or Vanguard. Optional RiotUserSettings.ini import only reads your local configuration file when triggered by the user."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does AimRituals perform on integrated graphics (iGPU) or a potato PC?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AimRituals uses custom analytical arena shaders, zero-PBR entity rendering, 50% to 100% internal 3D render scaling, and a one-click Potato performance preset so players on Intel UHD, Iris Xe, and AMD Vega integrated GPUs can train smoothly without Steam or heavy engine bloat."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does AimRituals require Steam, an account, or an internet connection?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. AimRituals is 100% offline-first. All profiles, crosshairs, routines, session history, and logs live locally under %APPDATA%\\AimRituals\\. You can run the portable aimrituals.exe directly from any folder or USB drive."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0B0812;
+      --surface: #13101D;
+      --container: #1A1428;
+      --outline: #302442;
+      --primary: #6D28D9;
+      --primary-hover: #7C3AED;
+      --violet: #A855F7;
+      --lavender: #C4B5FD;
+      --success: #34D399;
+      --text: #F5F3FF;
+      --muted: #A7A1B8;
+      --font: 'Bahnschrift', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --mono: 'Cascadia Mono', 'Consolas', monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background: radial-gradient(circle at top center, #1b1133 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--lavender); text-decoration: none; }
+    a:hover { color: #ffffff; text-decoration: underline; }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--outline);
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #ffffff;
+    }
+    .brand span { color: var(--violet); }
+    nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.95rem;
+    }
+    .hero {
+      padding: 44px 0 32px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(168, 85, 247, 0.14);
+      border: 1px solid rgba(168, 85, 247, 0.35);
+      color: var(--lavender);
+      font-size: 0.85rem;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 auto 14px;
+      max-width: 820px;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.15;
+      color: #ffffff;
+    }
+    .lead {
+      margin: 0 auto 26px;
+      max-width: 740px;
+      font-size: 1.1rem;
+      color: var(--muted);
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.98rem;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      border: 1px solid var(--violet);
+    }
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+    .btn-secondary {
+      background: var(--container);
+      color: var(--text);
+      border: 1px solid var(--outline);
+    }
+    .btn-secondary:hover {
+      background: #241c38;
+      text-decoration: none;
+    }
+    .hero-shot {
+      width: 100%;
+      max-width: 960px;
+      border-radius: 14px;
+      border: 1px solid var(--outline);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      display: block;
+      margin: 0 auto;
+    }
+    section {
+      margin-top: 48px;
+    }
+    h2 {
+      font-size: 1.55rem;
+      margin: 0 0 16px;
+      color: #ffffff;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--lavender);
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      border-radius: 14px;
+      overflow: hidden;
+      font-size: 0.95rem;
+    }
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--outline);
+    }
+    th {
+      background: var(--container);
+      color: var(--lavender);
+    }
+    tr:last-child td { border-bottom: none; }
+    .ok { color: var(--success); font-weight: 600; }
+    code {
+      font-family: var(--mono);
+      background: var(--container);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      color: var(--lavender);
+    }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: #ffffff;
+    }
+    details p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--outline);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Aim<span>Rituals</span></div>
+      <nav aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#valorant">VALORANT Parity</a>
+        <a href="#compare">Comparison</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/Rahulpatel54/aimRituals">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="badge">100% Free Windows Freeware · Windows 10 / 11 x64 · Offline-First</div>
+        <h1>AimRituals — Offline iGPU VALORANT Aim Trainer</h1>
+        <p class="lead">
+          <strong>AimRituals Aim Trainer</strong> is a native 3D FPS aim trainer built in Rust for VALORANT players on
+          integrated graphics (iGPU) and potato PCs. One standalone <code>aimrituals.exe</code> — zero accounts,
+          zero Steam requirement, and zero telemetry.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/Rahulpatel54/aimRituals/releases/latest">Download Latest Windows Release</a>
+          <a class="btn btn-secondary" href="https://github.com/Rahulpatel54/aimRituals">View Source on GitHub</a>
+        </div>
+        <img class="hero-shot" src="assets/dashboard.png" alt="AimRituals offline iGPU VALORANT aim trainer dashboard preview">
+      </section>
+
+      <section id="features">
+        <h2>Built for Integrated Graphics &amp; Zero-Bloat Warmups</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>iGPU &amp; Potato PC Ready</h3>
+            <p>Custom analytical arena shaders, zero-PBR targets, 50%–100% internal 3D render scaling, and a one-click <code>Potato</code> preset keep frame pacing crisp on Intel UHD, Iris Xe, and AMD Vega laptops.</p>
+          </article>
+          <article class="card">
+            <h3>Single Portable Executable</h3>
+            <p>Menus, WebView2 UI, shaders, and <code>.ogg</code> audio cues compile into one standalone <code>aimrituals.exe</code>. Drop it into any folder or USB drive and launch in seconds.</p>
+          </article>
+          <article class="card">
+            <h3>11 Focused Training Modes</h3>
+            <p>Includes <code>Static Clicking</code>, <code>Gridshot</code>, <code>Flick Training</code>, <code>Microshot</code>, <code>Spidershot</code>, <code>Reflex Shot</code>, <code>Target Switching</code>, <code>Tracking</code>, <code>HP Tracking</code>, <code>Strafeshot</code>, and <code>Random Chaos</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Curated &amp; Custom Routines</h3>
+            <p>Train with 5 built-in playlists (<em>Warm-Up</em>, <em>Click Accuracy</em>, <em>Speed Training</em>, <em>Tracking Focus</em>, <em>Full Workout</em>) or build and share up to 20-stage custom JSON routines.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="valorant">
+        <h2>True VALORANT Config Parity &amp; Cross-Game Sensitivity</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>RiotUserSettings.ini Import</h3>
+            <p>Import your local VALORANT sensitivity cleanly from <code>RiotUserSettings.ini</code> (read-only) with exact <code>0.07°/count</code> yaw scaling and <code>103°</code> 16:9 FOV parity.</p>
+          </article>
+          <article class="card">
+            <h3>VALORANT Bot Head (0.105 m)</h3>
+            <p>Practice true-scale headshots with the dedicated <code>0.105 m</code> Bot Head target preset or adjust target sizes freely from <code>0.35x</code> to <code>1.50x</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Raw Win32 Mouse Input</h3>
+            <p>Captures unaccelerated hardware mouse deltas via Win32 <code>WM_INPUT</code> alongside built-in Setup Parity Checks for VSync, FPS caps, GPU selection, and FOV.</p>
+          </article>
+          <article class="card">
+            <h3>9-Game cm/360 Converter</h3>
+            <p>Convert physical <code>cm/360</code> sensitivity across VALORANT, CS2, Apex Legends, Overwatch 2, KovaaK's, Aimlabs, Roblox, Minecraft Java, and direct <code>cm/360</code>.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="compare">
+        <h2>Why Players Choose AimRituals</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>AimRituals</th>
+              <th>Traditional Trainers (Aimlabs / KovaaK's)</th>
+              <th>Browser Trainers</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Price &amp; License</td>
+              <td class="ok">Free · Windows Freeware</td>
+              <td>Free w/ Plus upsells or Paid</td>
+              <td>Free w/ Ads or Accounts</td>
+            </tr>
+            <tr>
+              <td>Offline Single-File Portable</td>
+              <td class="ok">Yes (1 portable .exe)</td>
+              <td>No (Steam / GBs of storage)</td>
+              <td>Requires browser + internet</td>
+            </tr>
+            <tr>
+              <td>Account / Telemetry</td>
+              <td class="ok">Zero accounts · Zero telemetry</td>
+              <td>Account / Steam required</td>
+              <td>Often account-gated</td>
+            </tr>
+            <tr>
+              <td>iGPU Render Scale &amp; Potato Mode</td>
+              <td class="ok">Built-in (50%–100% scale)</td>
+              <td>Heavy engine overhead</td>
+              <td>Browser compositor overhead</td>
+            </tr>
+            <tr>
+              <td>Raw Win32 Mouse Input</td>
+              <td class="ok">Native WM_INPUT</td>
+              <td>Native</td>
+              <td>Browser Pointer Lock API</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+        <details>
+          <summary>Is AimRituals safe to use with VALORANT and Riot Vanguard?</summary>
+          <p>Yes. AimRituals is a completely separate offline Windows executable that never injects into, reads memory from, or interacts with VALORANT or Vanguard. The optional <code>RiotUserSettings.ini</code> import only reads your local config file when you choose Import.</p>
+        </details>
+        <details>
+          <summary>Does AimRituals work on integrated graphics (Intel UHD / Iris Xe / AMD Vega)?</summary>
+          <p>Yes. AimRituals is specifically optimized for iGPUs and budget laptops using analytical arena shaders, zero-PBR targets, adjustable 3D render scaling (50%–100%), and a one-click <code>Potato</code> preset under <strong>Settings → Performance</strong>.</p>
+        </details>
+        <details>
+          <summary>Where is my training data saved?</summary>
+          <p>All profiles, crosshairs, routines, settings, session history, and crash logs stay locally on your PC under <code>%APPDATA%\AimRituals\</code>.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <span>AimRituals — Created by <strong>aaluMotaBhaalu</strong> · <a href="https://github.com/Rahulpatel54/aimRituals/blob/main/LICENSE">Freeware EULA</a></span>
+      <span><a href="https://github.com/Rahulpatel54/aimRituals">GitHub Repository</a> · <a href="https://github.com/Rahulpatel54/aimRituals/releases">Releases</a></span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -4,11 +4,13 @@ version = "1.0.0"
 edition = "2024"
 rust-version = "1.98"
 authors = ["aaluMotaBhaalu"]
-description = "Lightweight, offline-first native 3D FPS aim-training application"
+description = "AimRituals Aim Trainer — Lightweight, 100% offline 3D VALORANT aim trainer for Windows iGPU and low-spec PCs"
+homepage = "https://rahulpatel54.github.io/aimRituals/"
+repository = "https://github.com/Rahulpatel54/aimRituals"
 readme = "README.md"
 license-file = "LICENSE"
 publish = false
-keywords = ["aim-trainer", "fps", "bevy", "gaming", "calibration"]
+keywords = ["valorant", "aim-trainer", "offline", "igpu", "fps"]
 categories = ["games"]
 
 [dependencies]
