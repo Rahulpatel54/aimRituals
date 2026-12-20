@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 PackageIdentifier: AimRituals.AimRituals
 PackageVersion: ${VERSION}
 PackageLocale: en-US
@@ -8,6 +9,7 @@ PackageName: AimRituals
 PackageUrl: https://rahulpatel54.github.io/aimRituals/
 License: Proprietary
 LicenseUrl: ${REPO_URL}/blob/main/LICENSE
+PrivacyUrl: https://rahulpatel54.github.io/aimRituals/privacy.html
 ShortDescription: Offline 3D VALORANT aim trainer for Windows iGPU and potato PCs.
 Description: >-
   AimRituals Aim Trainer is a lightweight, 100% offline 3D FPS aim-training application
@@ -27,4 +29,4 @@ Tags:
   - raw-input
 ReleaseNotesUrl: ${REPO_URL}/releases/tag/v${VERSION}
 ManifestType: defaultLocale
-ManifestVersion: 1.9.0
+ManifestVersion: 1.28.0

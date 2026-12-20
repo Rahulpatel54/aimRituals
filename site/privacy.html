@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — AimRituals Aim Trainer</title>
+  <meta name="description" content="AimRituals Privacy Policy: 100% offline Windows aim trainer with zero accounts, zero telemetry, and local-only storage.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://rahulpatel54.github.io/aimRituals/privacy.html">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="icon" type="image/x-icon" href="assets/aimrituals.ico">
+  <meta name="theme-color" content="#0B0812">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0B0812;
+      --surface: #13101D;
+      --container: #1A1428;
+      --outline: #302442;
+      --violet: #A855F7;
+      --lavender: #E9C7FF;
+      --text: #F4F1FA;
+      --muted: #A7A1B8;
+      --font: 'Bahnschrift', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --mono: 'Cascadia Mono', 'Consolas', monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background: radial-gradient(circle at top center, #1b1133 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--lavender); text-decoration: none; }
+    a:hover { color: #ffffff; text-decoration: underline; }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--outline);
+      margin-bottom: 32px;
+    }
+    .brand-logo img { display: block; height: 48px; width: auto; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--outline);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: 2rem; color: #ffffff; }
+    h2 { margin: 0 0 10px; font-size: 1.2rem; color: var(--lavender); }
+    p, li { color: var(--muted); }
+    code {
+      font-family: var(--mono);
+      background: var(--container);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--lavender);
+      font-size: 0.9em;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--outline);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand-logo" href="./" aria-label="AimRituals Home">
+        <img src="assets/logo-horizontal.svg" alt="aimRituals — Train, Improve, Dominate" width="160" height="48">
+      </a>
+      <nav aria-label="Back">
+        <a href="./">← Back to AimRituals</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>AimRituals Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> December 20, 2026 · <strong>Publisher:</strong> aaluMotaBhaalu</p>
+
+      <div class="card">
+        <h2>1. Zero Network Traffic &amp; Zero Data Collection</h2>
+        <p>
+          <strong>AimRituals</strong> is a 100% offline desktop application. It requires no user account, performs no
+          background network requests, and does not collect, transmit, sell, or share personal information, telemetry,
+          or crash reports with any server or third party.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>2. Local-Only Storage &amp; Session Analytics</h2>
+        <p>
+          All application configuration, sensitivity profiles, crosshairs, custom routines, session performance metrics
+          (accuracy, reaction time, overshoot/undershoot counts, FPS history), and diagnostic logs are stored strictly
+          locally on your Windows PC under <code>%APPDATA%\AimRituals\</code>. You may inspect, export, or delete this
+          folder at any time.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>3. Optional Local Configuration Import (RiotUserSettings.ini)</h2>
+        <p>
+          If you explicitly click the in-app VALORANT import action, AimRituals reads your local
+          <code>RiotUserSettings.ini</code> file in read-only mode solely to extract your sensitivity value into a local
+          AimRituals profile. AimRituals never modifies VALORANT files, hooks game memory, or transmits configuration
+          data off your device.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>4. Installer Runtime Check (Edge WebView2)</h2>
+        <p>
+          The Windows installer checks the local registry for Microsoft Edge WebView2 Runtime. Only if WebView2 is absent
+          on an older Windows system does the installer fetch Microsoft's official WebView2 Evergreen Bootstrapper from
+          Microsoft servers.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>5. Contact &amp; Support</h2>
+        <p>
+          Questions regarding this privacy policy can be submitted via
+          <a href="https://github.com/Rahulpatel54/aimRituals/issues">GitHub Issues</a>.
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <span>AimRituals — Created by <strong>aaluMotaBhaalu</strong> · <a href="https://github.com/Rahulpatel54/aimRituals/blob/main/LICENSE">Freeware EULA</a></span>
+    </footer>
+  </div>
+</body>
+</html>

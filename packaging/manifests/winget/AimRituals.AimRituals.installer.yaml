@@ -1,5 +1,9 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 PackageIdentifier: AimRituals.AimRituals
 PackageVersion: ${VERSION}
+Dependencies:
+  PackageDependencies:
+    - PackageIdentifier: Microsoft.EdgeWebView2Runtime
 Installers:
   - Architecture: x64
     InstallerType: zip
@@ -14,5 +18,11 @@ Installers:
     Scope: user
     InstallerUrl: ${REPO_URL}/releases/download/v${VERSION}/aimrituals-setup-v${VERSION}-win64.exe
     InstallerSha256: ${INSTALLER_EXE_SHA256}
+    InstallModes:
+      - interactive
+      - silent
+      - silentWithProgress
+    UpgradeBehavior: install
+    ProductCode: '{8D6B4F3E-4C12-4F55-9D38-2197C0E1F2A1}_is1'
 ManifestType: installer
-ManifestVersion: 1.9.0
+ManifestVersion: 1.28.0
