@@ -5,8 +5,9 @@ on:
     branches: [ main ]
     paths:
       - 'site/**'
-      - '.github/assets/dashboard.png'
+      - '.github/assets/**'
       - 'assets/branding/aimrituals.ico'
+      - 'assets/branding/aimrituals-production-assets/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -35,7 +36,14 @@ jobs:
           mkdir -p _site/assets
           cp -r site/* _site/
           cp .github/assets/dashboard.png _site/assets/dashboard.png
+          cp ".github/assets/Neon AimRituals Gaming Emblem.png" _site/assets/og-banner.png
           cp assets/branding/aimrituals.ico _site/assets/aimrituals.ico
+          cp assets/branding/aimrituals-production-assets/svg/aimrituals-primary-horizontal.svg _site/assets/logo-horizontal.svg
+          cp assets/branding/aimrituals-production-assets/svg/aimrituals-emblem.svg _site/assets/emblem.svg
+          cp assets/branding/aimrituals-production-assets/svg/aimrituals-app-icon.svg _site/assets/icon.svg
+          cp assets/branding/aimrituals-production-assets/app-icons/aimrituals-128.png _site/assets/icon-128.png
+          cp assets/branding/aimrituals-production-assets/app-icons/aimrituals-256.png _site/assets/icon-256.png
+          cp assets/branding/aimrituals-production-assets/app-icons/aimrituals-512.png _site/assets/icon-512.png
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5

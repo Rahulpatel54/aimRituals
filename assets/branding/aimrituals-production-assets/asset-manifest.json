@@ -1,0 +1,56 @@
+{
+  "name": "aimRituals Production Brand Assets",
+  "version": "2.0",
+  "referenceBasis": [
+    "Neon AimRituals Gaming Emblem.webp",
+    "aimRituals Neon Esports Brand Kit.webp"
+  ],
+  "formats": {
+    "vector": "SVG",
+    "transparentRaster": "PNG",
+    "appIcons": "PNG",
+    "favicon": "ICO"
+  },
+  "files": {
+    "svg": [
+      "aimrituals-app-icon-mono.svg",
+      "aimrituals-app-icon.svg",
+      "aimrituals-emblem-purple.svg",
+      "aimrituals-emblem-white.svg",
+      "aimrituals-emblem.svg",
+      "aimrituals-primary-horizontal-white.svg",
+      "aimrituals-primary-horizontal.svg",
+      "aimrituals-primary-stacked.svg",
+      "aimrituals-wordmark-white.svg",
+      "aimrituals-wordmark.svg"
+    ],
+    "transparentPng": [
+      "aimrituals-emblem-purple.png",
+      "aimrituals-emblem-white.png",
+      "aimrituals-emblem.png",
+      "aimrituals-primary-horizontal-white.png",
+      "aimrituals-primary-horizontal.png",
+      "aimrituals-primary-stacked.png",
+      "aimrituals-wordmark-white.png",
+      "aimrituals-wordmark.png"
+    ],
+    "appIcons": [
+      "aimrituals-1024.png",
+      "aimrituals-128.png",
+      "aimrituals-256.png",
+      "aimrituals-32.png",
+      "aimrituals-512.png",
+      "aimrituals-64.png",
+      "aimrituals-favicon.ico",
+      "aimrituals-mono-1024.png",
+      "aimrituals-mono-128.png",
+      "aimrituals-mono-256.png",
+      "aimrituals-mono-32.png",
+      "aimrituals-mono-512.png",
+      "aimrituals-mono-64.png"
+    ],
+    "preview": [
+      "aimrituals-brand-preview.png"
+    ]
+  }
+}

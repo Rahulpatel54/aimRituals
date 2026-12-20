@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src=".github/assets/Neon%20AimRituals%20Gaming%20Emblem.png" alt="aimRituals — Train, Improve, Dominate" width="760">
+
 # AimRituals — Offline iGPU VALORANT Aim Trainer
 
 **AimRituals Aim Trainer is a lightweight, 100% offline Windows 3D FPS aim trainer built for VALORANT players on integrated graphics (iGPU) and potato PCs — created by aaluMotaBhaalu.**  

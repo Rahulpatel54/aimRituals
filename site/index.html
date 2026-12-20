@@ -15,14 +15,21 @@
   <meta property="og:title" content="AimRituals — Offline iGPU VALORANT Aim Trainer">
   <meta property="og:description" content="Lightweight, 100% offline native 3D VALORANT aim trainer for Windows integrated graphics (iGPU) and low-spec PCs. Zero accounts, zero telemetry, single portable .exe.">
   <meta property="og:url" content="https://rahulpatel54.github.io/aimRituals/">
-  <meta property="og:image" content="https://rahulpatel54.github.io/aimRituals/assets/dashboard.png">
+  <meta property="og:image" content="https://rahulpatel54.github.io/aimRituals/assets/og-banner.png">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta property="og:image:alt" content="AimRituals — Train, Improve, Dominate">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AimRituals — Offline iGPU VALORANT Aim Trainer">
   <meta name="twitter:description" content="Single-file offline 3D VALORANT aim trainer built in Rust for integrated graphics and potato PCs. Raw Win32 mouse input, RiotUserSettings.ini import, 11 modes.">
-  <meta name="twitter:image" content="https://rahulpatel54.github.io/aimRituals/assets/dashboard.png">
+  <meta name="twitter:image" content="https://rahulpatel54.github.io/aimRituals/assets/og-banner.png">
 
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
   <link rel="icon" type="image/x-icon" href="assets/aimrituals.ico">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/icon-256.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="assets/icon-512.png">
+  <meta name="theme-color" content="#0B0812">
 
   <script type="application/ld+json">
   {
@@ -47,6 +54,8 @@
       "priceCurrency": "USD"
     },
     "description": "AimRituals Aim Trainer is a free, 100% offline native 3D VALORANT aim trainer built in Rust for Windows integrated graphics (iGPU) and potato PCs, featuring raw Win32 mouse input, RiotUserSettings.ini import, 0.105 m VALORANT Bot Head sizing, and 11 training modes.",
+    "logo": "https://rahulpatel54.github.io/aimRituals/assets/icon-512.png",
+    "image": "https://rahulpatel54.github.io/aimRituals/assets/og-banner.png",
     "screenshot": "https://rahulpatel54.github.io/aimRituals/assets/dashboard.png",
     "featureList": [
       "100% offline single portable Windows executable with zero accounts or telemetry",
@@ -132,13 +141,17 @@
       padding-bottom: 24px;
       border-bottom: 1px solid var(--outline);
     }
-    .brand {
-      font-size: 1.25rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      color: #ffffff;
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
     }
-    .brand span { color: var(--violet); }
+    .brand-logo img {
+      display: block;
+      height: 58px;
+      width: auto;
+      max-width: 100%;
+    }
     nav {
       display: flex;
       gap: 18px;
@@ -305,9 +318,11 @@
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <div class="wrap" id="top">
     <header>
-      <div class="brand">Aim<span>Rituals</span></div>
+      <a class="brand-logo" href="#top" aria-label="AimRituals Home">
+        <img src="assets/logo-horizontal.svg" alt="aimRituals — Train, Improve, Dominate" width="210" height="64">
+      </a>
       <nav aria-label="Primary">
         <a href="#features">Features</a>
         <a href="#valorant">VALORANT Parity</a>

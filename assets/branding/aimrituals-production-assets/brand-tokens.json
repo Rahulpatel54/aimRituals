@@ -1,0 +1,27 @@
+{
+  "brand": "aimRituals",
+  "tagline": "TRAIN \u2022 IMPROVE \u2022 DOMINATE",
+  "colors": {
+    "background": "#0B0812",
+    "primaryViolet": "#A855F7",
+    "deepViolet": "#6D28D9",
+    "lavender": "#E9C7FF",
+    "softWhite": "#F4F1FA"
+  },
+  "gradients": {
+    "emblem": [
+      "#F4DFFF",
+      "#C77BFF",
+      "#A020F0",
+      "#7200D8"
+    ],
+    "wordmarkAim": [
+      "#FFFFFF",
+      "#DCE0EC"
+    ],
+    "wordmarkRituals": [
+      "#D65CFF",
+      "#8100E9"
+    ]
+  }
+}
