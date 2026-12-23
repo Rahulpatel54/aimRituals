@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [string]$RepoUrl = "https://github.com/Rahulpatel54/aimRituals",
+    [string]$RepoUrl = "https://github.com/aaluMotaBhaalu/aimRituals",
     [switch]$Build
 )
 

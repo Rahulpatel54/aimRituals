@@ -4,10 +4,9 @@
 
 # AimRituals — Offline iGPU VALORANT Aim Trainer
 
-**AimRituals Aim Trainer is a lightweight, 100% offline Windows 3D FPS aim trainer built for VALORANT players on integrated graphics (iGPU) and potato PCs — created by aaluMotaBhaalu.**  
-Single portable `.exe`, instant cold launches, raw Win32 mouse input, `RiotUserSettings.ini` import, and `0.105 m` VALORANT Bot Head precision — zero accounts, zero telemetry, zero bloat.
+**A fast, 100% offline 3D aim trainer for Windows — engineered to run smoothly on low-end laptops, integrated graphics (iGPU), and even alongside live matchmaking queues.**  
 
-[Download Latest Release (Windows x64)](https://github.com/Rahulpatel54/aimRituals/releases/latest) · [Official Website](https://rahulpatel54.github.io/aimRituals/) · [Release Notes](RELEASE_NOTES.md)
+[**Download Latest Version**](https://github.com/aaluMotaBhaalu/aimRituals/releases/latest) · [**Official Website**](https://aalumotabhaalu.github.io/aimRituals/) · [**Check for Updates**](https://github.com/aaluMotaBhaalu/aimRituals/releases) · [**Release Notes**](RELEASE_NOTES.md)
 
 ![AimRituals offline iGPU VALORANT aim trainer dashboard](.github/assets/dashboard.png)
 
@@ -15,135 +14,119 @@ Single portable `.exe`, instant cold launches, raw Win32 mouse input, `RiotUserS
 
 ---
 
-## Why AimRituals?
+## Why Players Love AimRituals (Hero Features)
 
-Most modern aim trainers require gigabytes of disk space, mandatory logins, always-online launchers, and heavy game-engine overhead that stutters or drops frames on budget laptops and integrated GPUs.
-
-**AimRituals** was built to solve that directly:
-- **Lightweight Single Executable:** Built natively in Rust with Bevy and Windows Edge WebView2 — audio cues, shaders, and menus are compiled into one standalone `aimrituals.exe` with no external asset packs to manage.
-- **Integrated-GPU Performance First:** Uses custom analytical arena and zero-PBR target/viewmodel shaders (`fwidth` anti-aliasing, zero heavy post-processing), optional **50%–100% internal 3D render scaling**, high-resolution Win32 frame pacing, and background throttling (`15 FPS` + WebView2 low-memory coasting).
-- **100% Offline & Private:** No accounts, no background network traffic, and no tracking. Profiles, crosshairs, routines, settings, logs, and session history stay locally on your PC under `%APPDATA%\AimRituals\`.
-- **True `cm/360` & VALORANT Config Alignment:** Captures unaccelerated raw Win32 mouse input (`WM_INPUT`), supports direct **local VALORANT config import** (`RiotUserSettings.ini`), matches exact `0.07°/count` + `103°` 16:9 FOV scaling, provides **Setup Parity Checks**, and includes a **Bot Head (`0.105 m`)** target preset.
+### Warm Up *While* Your Matchmaking Queue Runs in the Background
+Most aim trainers eat gigabytes of RAM and heavy GPU resources, forcing you to close them before queuing. **AimRituals** is built differently:
+- **Ultra-Low Resource Usage:** Lightweight native Rust rendering, custom analytical shaders, a one-click **Potato** preset, and `50%–100%` 3D render scaling keep CPU, GPU, and RAM usage minimal—even on Intel UHD, Iris Xe, and AMD Vega integrated graphics.
+- **Train During Queue Times:** Keep AimRituals open while searching for a VALORANT or CS2 match. The moment your queue pops and you `Alt+Tab` back into your game, AimRituals automatically throttles to **15 FPS** and drops menu UI memory (`WebView2` low-memory coasting), staying quiet in the background until your next queue.
+- **100% Offline & Instant Launch:** Boots in under 2 seconds with zero logins, zero launcher updates, and zero network activity.
 
 ---
 
-## What AimRituals Offers
+## Download & Run in 30 Seconds (Windows 10 / 11 x64)
 
-### 11 Training Modes
-Every mode supports **Easy**, **Medium**, **Hard**, and **Custom** tuning (duration, manual target size `0.35x–1.50x` or **VALORANT Bot Head `0.105 m`**, speed, flick angle, target count, Gridshot grid layout, movement patterns, HP time-to-kill, and orb lifetime):
+Grab either package from [**Latest Releases**](https://github.com/aaluMotaBhaalu/aimRituals/releases/latest):
 
-| Category | Modes | Focus |
-|---|---|---|
-| **Clicking & Precision** | `Static Clicking`, `Gridshot`, `Microshot`, `Reflex Shot`, `Random Chaos` | Target acquisition, micro-adjustments, cadence, reaction timing |
-| **Flick & Switching** | `Flick Training`, `Spidershot`, `Target Switching` | Large-angle snaps, center resets, overshoot control, multi-target switches |
-| **Tracking & Movement** | `Tracking`, `HP Tracking`, `Strafeshot` | Smooth continuous tracking, directional strafes, Hover / Hold Click TTK |
+- **Option A — Portable ZIP *(Zero Install, USB-Ready)*:**
+  1. Download `AimRituals-vX.Y.Z-win64-portable.zip` (`~17 MB`).
+  2. Extract to any folder (or a USB drive) and double-click `aimrituals.exe`.
+- **Option B — Windows Installer *(Start Menu & Shortcut)*:**
+  1. Download and run `aimrituals-setup-vX.Y.Z-win64.exe` (`~11 MB`).
+  2. Installs cleanly with shortcuts, an uninstaller, and automatic Edge WebView2 check on older Windows 10 PCs.
 
-### Multi-Step Training Routines
-Train sequentially with automatic mode transitions, a live pause step banner, and combined + per-step post-run breakdowns under **TRAINING → Training Routines**:
-- **5 Curated Routines Included:** *Warm-Up*, *Click Accuracy*, *Speed Training*, *Tracking Focus*, and *Full Workout*.
-- **Custom Routine Builder & Sharing:** Card-based stage editor (up to 20 stages) with per-stage mode, difficulty (`Easy/Medium/Hard/Custom`), duration, Target Size slider + **VALORANT Bot Head (`0.105 m`)** toggle, mode options, reorder/duplicate controls, and JSON Import/Export.
-
-### Calibrated Cross-Game Sensitivity
-Use **LOADOUT → Sensi Converter** to match your physical `360°` mouse turn distance seamlessly across supported titles:
-
-| Supported Game / Engine Preset | Sensitivity Model | Default Horiz. FOV | Default Sens |
-|---|---|---|---|
-| **Valorant** | `0.07° / count` linear yaw | `103.0°` | `0.35` |
-| **Counter-Strike 2** | `0.022° / count` Source `m_yaw` | `106.26°` | `1.0` |
-| **Apex Legends** | `0.022° / count` Source `m_yaw` | `110.0°` | `1.2` |
-| **Overwatch 2** | `0.0066° / count` linear yaw | `103.0°` | `4.0` |
-| **KovaaK's (Quake/Source)** | `0.022° / count` reference yaw | `103.0°` | `1.0` |
-| **Aimlabs (Generic)** | `0.05° / count` base scale | `103.0°` | `0.5` |
-| **Roblox (Generic Camera)** | `0.39783° / count` generic scale | `90.0°` | `0.1` |
-| **Minecraft (Java Edition)** | Cubic curve `1.2 × (0.003 × sens + 0.2)³` (`0–200%`) | `90.0°` | `50.0` |
-| **Generic (Direct cm/360)** | Direct physical `cm/360` input | `103.0°` | `1.0` |
-
-### Hardware Tuning, Audio & Visuals
-- **Clean Classic Home & 5-Tab Submenu Shell:** Classic quick-launch Home Screen (`Quick Start`, `Training`, `Loadout & Sens`, `Progress`, `Settings`, `Quit`) plus a 5-tab navigation shell inside `TRAINING`, `LOADOUT` (`Sensitivity`, `Crosshair`, `Arena & Sky`, `Sensi Converter`), `PROGRESS`, and `SETTINGS` (`Display & F3`, `Performance`, `Audio & UI SFX`, `Arena HUD & Arms`, `About & Support`).
-- **Hardware Calibration (`Settings -> Performance`):** 5 one-click presets (`Potato` to `Ultra`), internal 3D render scale (`50%–100%`), MSAA/mesh/lighting presets, GPU adapter selector, worker thread count, dismissible **Setup Checks** with 1-click Auto-Fixes, live **60s Performance Diagnostics** graph, and frame-latency control.
-- **Zero-Bloat Procedural UI Audio:** Startup-synthesized PCM menu feedback (`Audio & UI SFX` volume + mute toggle) alongside hit/miss/spawn audio — zero external `.wav` asset bloat.
-- **Live Analytics & PBs:** Automatic personal-best tracking, overshoot/undershoot/switch efficiency metrics, angular error analytics, F3 corner FPS overlay, and 10-run Progression trend graphs.
-- **Analytical Arena Styles & Target Themes:** 4 themes (`Obsidian`, `Graybox Cool`, `Graybox Warm`, `Cyber Violet`), 4 procedural patterns (`Pure Color`, `Grid Tiles`, `Checkerboard`, `Concrete Tiles`), 3 enclosure modes, 5 solid-gradient skies, and **4 Target Color Themes** (`Auto`, `Neon Violet & Cyan`, `Crimson & Cobalt`, `Tactical Amber & Emerald`) for optimal contrast in dark or bright rooms — plus a toggleable left/right-handed low-poly viewmodel.
-- **Accessibility & Identity:** **1-Click High-Contrast Crosshair** (`#FFFFFF` + `3 px` black outline, `21:1` edge contrast), `50%–400%` UI scale presets, and embedded multi-size tactical reticle icon (`assets/branding/aimrituals.ico`).
+> **Windows SmartScreen Note:** Because freeware builds are currently unsigned, Windows may show *"Windows protected your PC"* on first launch. You can verify the hash against `SHA256SUMS.txt` (`Get-FileHash .\aimrituals.exe -Algorithm SHA256`), then click **More info → Run anyway**.
 
 ---
 
-## Getting Started (Windows 10 / 11 x64)
+## Rich Features Built In
 
-### Option 1: Portable ZIP *(Zero Install)*
-1. Download `AimRituals-vX.Y.Z-win64-portable.zip` from **Releases**.
-2. Extract it to any folder (or a USB drive).
-3. Double-click `aimrituals.exe`.
+### 1. Daily Stats Tracking & Progress Reporting (`PROGRESS`)
+Track your daily improvement locally without needing an online account:
+- Full **Session History** filtered by mode and date, plus automatic **Personal Best (PB)** tracking.
+- Detailed post-run analytics: **Accuracy %**, **Reaction Time**, **Overshoot / Undershoot counts**, **Target Switch Efficiency**, and **10-Run Progression** trend graphs.
+- Optional **in-arena performance diagnostics** (`Settings → Display & F3`) showing live FPS (min/avg/max), frame time, CPU, and RAM.
 
-### Option 2: Windows Installer
-1. Download and run `aimrituals-setup-vX.Y.Z-win64.exe` from **Releases**.
-2. Installs cleanly to your Programs folder with Start Menu shortcuts and an uninstaller.
-3. On older **Windows 10** systems missing Microsoft Edge WebView2 Runtime, the installer downloads/installs Microsoft's Evergreen Bootstrapper automatically — and portable builds prompt with a direct link to Microsoft's official WebView2 download if absent.
+### 2. Sensitivity Finder *(Beta)* & Passive Insights (`LOADOUT → SENS FINDER` / `INSIGHTS`)
+Stop guessing your sensitivity blindly:
+- **Guided Sensitivity Finder *(Beta)*:** Enter your **Game Genre** (*Tactical FPS: Valorant / CS2*, *Balanced*, or *Tracking FPS*), **Mousepad Width (cm)**, and **Aiming Style** (*Wrist*, *Hybrid*, or *Arm*). Run **Quick Finder (~2 min)** or **Full Finder (~4 min)**—your sensitivity stays hidden during each block so only real speed, accuracy, and stability pick your optimal `cm/360` plateau, which you can apply or save as a new profile in one click.
+- **Passive Background Coach & Flick Insights *(Beta)*:** Quietly evaluates your normal sessions (every 5 runs) to reveal **8-direction over/underflick bias**, **distance-band flick accuracy**, and **tracking speed match**, offering optional sensitivity refinements only when you choose to apply them.
 
-### Verifying Downloads & Windows SmartScreen
-Unsigned executables may trigger **Windows protected your PC (SmartScreen)** on first launch. Verify your file against `SHA256SUMS.txt` before opening:
+### 3. Cross-Game Sensitivity Converter (`LOADOUT → SENSI CONVERTER`)
+Convert your physical `cm/360` turn distance seamlessly across **9 supported profiles**:
+`Valorant` · `Counter-Strike 2` · `Apex Legends` · `Overwatch 2` · `KovaaK's (Quake/Source)` · `Aimlabs (Generic)` · `Roblox (Generic Camera)` · `Minecraft (Java Edition)` · `Generic (Direct cm/360)`.
 
-```powershell
-Get-FileHash .\aimrituals.exe -Algorithm SHA256
-```
+### 4. Custom Arena Environment & Crosshair Studio (`LOADOUT`)
+- **Crosshair Designer (`LOADOUT → CROSSHAIR`):** Customize 9 reticle styles (`Dot`, `Cross`, `Cross + Dot`, `T-Shape`, `Circle`, `Diamond`, `Chevron`, etc.), size, thickness, gap, outline, color, opacity, or click **High-Contrast Tactical** for instant visibility.
+- **Custom Arena & Sky (`LOADOUT → ARENA & SKY`):** Mix and match **4 Arena Themes** (`Obsidian`, `Graybox Cool`, `Graybox Warm`, `Cyber Violet`), **4 Surface Patterns** (`Pure Color`, `Grid Tiles`, `Checkerboard`, `Concrete Tiles`), **3 Room Enclosures**, **5 Sky Gradients**, **4 Target Color Themes**, and toggle a left- or right-handed viewmodel.
 
-If the hash matches `SHA256SUMS.txt`, click **More info → Run anyway**.
-
----
-
-## Controls & Keyboard Shortcuts
-
-| Shortcut | Where | Action |
-|---|---|---|
-| `Esc` | In Arena / Pause / Menus | Pause or resume training; step back out of menu screens or open modals |
-| `Left Click` | Ready Gate | Lock in and start the `3-2-1` countdown *(when LMB Ready Gate is enabled)* |
-| `F3` | Anywhere *(shown in Arena)* | Cycle corner FPS / frame-time / CPU / RAM / GPU overlay |
-| `F11` or `Alt + Enter` | Anywhere | Toggle borderless fullscreen / windowed mode |
-| `Alt + 1..4` | In 3D Arena | Switch Arena Theme (`Obsidian`, `Graybox Cool`, `Graybox Warm`, `Cyber Violet`) |
-| `Alt + P` | In 3D Arena | Cycle Surface Pattern (`Pure Color`, `Grid Tiles`, `Checkerboard`, `Concrete Tiles`) |
-| `Alt + K` | In 3D Arena | Cycle Sky Gradient Preset |
-| `Alt + V` | In 3D Arena | Cycle Arena Enclosure (`Open Curb`, `Open Void`, `Enclosed Room`) |
+### 5. 11 Training Modes, 5 Curated Routines & Custom Routine Maker (`TRAINING`)
+- **11 Modes** (`Easy`, `Medium`, `Hard`, and `Custom`, plus a **VALORANT Bot Head `0.105 m`** target preset):
+  - **Clicking & Precision:** `Static Clicking`, `Gridshot`, `Microshot`, `Reflex Shot`, `Random Chaos`
+  - **Flicks & Switching:** `Flick Training`, `Spidershot`, `Target Switching`
+  - **Tracking & Movement:** `Tracking`, `HP Tracking`, `Strafeshot`
+- **5 Built-In Playlists:** *Warm-Up*, *Click Accuracy*, *Speed Training*, *Tracking Focus*, and *Full Workout*—or build your own up to **20 stages** in the **Routine Builder**.
 
 ---
 
-## Local Data, Crash Recovery & Support
+## Step-by-Step Guide: Custom Profiles, Crosshairs, Routines & Import / Export
 
-All user data stays offline under `%APPDATA%\AimRituals\` (older `%APPDATA%\AimForge\` folders migrate automatically on first launch):
+AimRituals makes it easy to copy your VALORANT config, back up your setup, or share routines and crosshairs with friends as `.json` files or clipboard text.
 
-| Folder | Contents |
-|---|---|
-| `settings\` | `app.toml` and `graphics.toml` configuration files |
-| `profiles\` | Saved sensitivity profiles (`.json`) |
-| `crosshairs\` | Saved crosshair profiles (`.json`) |
-| `routines\` | Saved multi-step training routines (`.json`) |
-| `sessions\` | Recorded session history & personal bests (`.json`) |
-| `logs\` | Daily rolling logs (max 7 kept) + `crash-*.log` panic reports |
+### A. Import Your Local VALORANT Sensitivity (`RiotUserSettings.ini`)
+1. Open **LOADOUT → SENSITIVITY** from the Home screen.
+2. Select an existing VALORANT profile (or click **`+ NEW`** and choose **Valorant**).
+3. Click **`IMPORT LOCAL VALORANT CONFIG`** (read-only).
+4. AimRituals reads your local `RiotUserSettings.ini`, fills in your exact VALORANT sensitivity (`0.07°/count` + `103°` FOV parity), and updates your `cm/360`.
+5. Click **`APPLY & SET ACTIVE`** (or **`▶ ENTER ARENA`**) to start training immediately.
 
-If something goes wrong or you want to share diagnostics:
-1. Open **Settings → About**.
-2. Click **OPEN LOGS FOLDER** or **COPY SYSTEM INFO**.
-3. If a previous session ever crashed, AimRituals shows a recovery banner on launch pointing directly to the generated crash log.
+### B. Export & Import Custom Sensitivity Profiles
+- **To Export & Share a Profile:**
+  1. Go to **LOADOUT → SENSITIVITY** and select the profile in the left sidebar.
+  2. Click **`EXPORT`**.
+  3. AimRituals automatically downloads `aimrituals-profile-<name>.json` to your Downloads folder **and** opens a modal where you can click **`COPY`** to copy the JSON text for Discord or backup.
+- **To Import a Profile:**
+  1. Go to **LOADOUT → SENSITIVITY** and click **`IMPORT`**.
+  2. Either click **`CHOOSE FILE`** to select a saved `.json` file, **or** paste the exported JSON text into the box.
+  3. Click **`IMPORT`** — it is added safely as a new profile without overwriting your current ones.
+
+### C. Export & Import Custom Crosshairs
+- **To Export a Crosshair:**
+  1. Go to **LOADOUT → CROSSHAIR** and pick your crosshair under **CROSSHAIR PROFILES**.
+  2. Click **`EXPORT`** to download `aimrituals-crosshair-<name>.json` and optionally **`COPY`** the JSON text.
+- **To Import a Crosshair:**
+  1. Go to **LOADOUT → CROSSHAIR** and click **`IMPORT`**.
+  2. Use **`CHOOSE FILE`** or paste the shared JSON text, then click **`IMPORT`**.
+
+### D. Create, Export & Share Custom Training Routines (`TRAINING → TRAINING ROUTINES`)
+- **To Build Your Own Routine:**
+  1. Open **TRAINING** and switch to the **`TRAINING ROUTINES`** tab at the top.
+  2. Under **SAVED ROUTINES**, click **`+ NEW`** (or select a built-in routine and click **`DUPLICATE`** to tweak it).
+  3. In **ROUTINE BUILDER** on the right, set a **Routine Name** and **Notes / Focus**.
+  4. Click **`+ ADD STAGE`** (up to 20 stages), pick each stage's **Mode**, **Difficulty** (`Easy` / `Medium` / `Hard` / `Custom`), **Duration**, and **Target Size** (or **VALORANT Bot Head `0.105 m`**), and reorder or duplicate stages as needed.
+  5. Click **`SAVE ROUTINE`**, then hit **`▶ START ROUTINE`** to run your playlist straight through with combined + per-step results at the end.
+- **To Export or Import a Routine:**
+  - **Export:** Select any routine in **SAVED ROUTINES** and click **`EXPORT`** — it downloads `aimrituals-routine-<name>.json` and lets you **`COPY`** the JSON text to share with teammates or viewers.
+  - **Import:** Click **`IMPORT`** under **SAVED ROUTINES**, click **`CHOOSE FILE`** (or paste a friend's routine JSON text), and click **`IMPORT`**.
 
 ---
 
-## Frequently Asked Questions (VALORANT & iGPU Training)
+## Quick FAQ & Troubleshooting
 
-**Is AimRituals safe to use alongside VALORANT and Riot Vanguard?**  
-Yes. AimRituals is a standalone offline aim trainer that never hooks, modifies, or interacts with the VALORANT game process or memory. Its optional `RiotUserSettings.ini` import only reads your local configuration file when you click Import.
-
-**How does AimRituals run well on integrated graphics (iGPU) and potato PCs?**  
-Instead of heavy game-engine post-processing or browser WebGL overhead, AimRituals uses custom analytical arena shaders, zero-PBR target rendering, `50%–100%` internal 3D render scaling, and a one-click `Potato` preset in **Settings → Performance**.
-
-**Why use AimRituals instead of Aimlabs, KovaaK's, or browser trainers?**  
-Aimlabs and KovaaK's require Steam and gigabytes of disk space; browser trainers depend on browser tabs and WebGL scheduling. AimRituals ships as one portable offline Windows executable with native Win32 `WM_INPUT` mouse capture, `103°` VALORANT FOV parity, and `0.105 m` VALORANT Bot Head sizing.
-
-**Can I run AimRituals without installing anything or having internet access?**  
-Yes. Extract `AimRituals-vX.Y.Z-win64-portable.zip` to any folder or USB drive and launch `aimrituals.exe` completely offline.
+- **Is AimRituals safe with VALORANT and Riot Vanguard?**  
+  Yes. AimRituals runs as a completely separate offline executable and never attaches to, injects into, or modifies VALORANT. The optional `RiotUserSettings.ini` importer only reads your local config file when you click Import.
+- **Does it need internet or an account?**  
+  No. Profiles, crosshairs, routines, settings, daily session history, and crash logs stay locally on your PC under `%APPDATA%\AimRituals\`.
+- **Missing Edge WebView2 on Windows 10?**  
+  Windows 11 includes WebView2 by default. On older Windows 10 installs, the setup `.exe` fetches Microsoft's official WebView2 installer automatically, and the portable build opens Microsoft's official WebView2 link if missing.
+- **How do I check for updates or report an issue?**  
+  Open **Settings → About** inside AimRituals to click **CHECK FOR LATEST UPDATES**, **KNOW MORE ON GITHUB**, **OPEN LOGS FOLDER**, or **COPY SYSTEM INFO**, then submit feedback on [GitHub Issues](https://github.com/aaluMotaBhaalu/aimRituals/issues).
 
 ---
 
-## Release Notes & Creator
+## Know More & Updates
 
-- **Created By:** aaluMotaBhaalu *(Support optional via **About & Support** inside Settings)*
-- **Release Notes:** See [RELEASE_NOTES.md](RELEASE_NOTES.md)
-- **License:** Freeware EULA — see [LICENSE](LICENSE)
+- **Official Website & Overview:** [https://aalumotabhaalu.github.io/aimRituals/](https://aalumotabhaalu.github.io/aimRituals/)
+- **Check for Latest Updates:** [Latest Releases](https://github.com/aaluMotaBhaalu/aimRituals/releases/latest) · [Release Notes](RELEASE_NOTES.md)
+- **Bug Reports & Feature Ideas:** [GitHub Issues](https://github.com/aaluMotaBhaalu/aimRituals/issues)
+- **Privacy & Terms:** [Privacy Policy](https://aalumotabhaalu.github.io/aimRituals/privacy.html) · [Freeware EULA](LICENSE) · Created by **aaluMotaBhaalu**

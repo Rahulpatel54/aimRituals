@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rahulpatel54.github.io/aimRituals/sitemap.xml
+Sitemap: https://aalumotabhaalu.github.io/aimRituals/sitemap.xml
